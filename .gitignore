@@ -1,0 +1,141 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Python bytecode & compiled extensions ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+*.dll
+
+# --- Distribution / packaging ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.manifest
+*.spec
+pip-wheel-metadata/
+
+# --- Virtual environments (venv, virtualenv, etc.) ---
+.venv/
+venv/
+ENV/
+env/
+.env/
+.virtualenv/
+pyvenv.cfg
+pip-selfcheck.json
+
+# --- Package / env managers ---
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# uv
+.uv/
+# keep uv.lock if you adopt uv — do not ignore
+
+# Poetry
+.poetry/
+# keep poetry.lock — do not ignore
+
+# Pipenv
+# keep Pipfile.lock — do not ignore
+
+# PDM
+.pdm-python
+.pdm-build/
+# keep pdm.lock — do not ignore
+
+# Conda / Mamba
+.conda/
+*.conda
+
+# pyenv local overrides (keep .python-version if you pin the project version)
+.python-version.local
+
+# --- Secrets / local env files ---
+.env
+.env.*
+!.env.example
+
+# --- Testing / coverage / lint ---
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+.ruff_cache/
+.pyre/
+.pyright/
+coverage.xml
+*.cover
+*.py,cover
+nosetests.xml
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# --- IDE / editors ---
+.idea/
+*.iml
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# --- Pipeline runtime (keep directory placeholders) ---
+/input/*
+!/input/.gitkeep
+/output/*
+!/output/.gitkeep
+/temp/*
+!/temp/.gitkeep
+/logs/*
+!/logs/.gitkeep
+
+# --- Generated artefacts ---
+*.debug.json
+*.epub
+
+# --- ML / OCR model caches (Marker, PyTorch, Hugging Face) ---
+.cache/
+.huggingface/
+.torch/
+torch_cache/
+*.onnx
+wandb/
+mlruns/
+runs/
+tensorboard/
+*.pt
+*.pth
+*.safetensors
