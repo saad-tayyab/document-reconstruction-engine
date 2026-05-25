@@ -1,0 +1,81 @@
+# Scan-to-EPUB pipeline configuration
+# Edit this file to control behavior without touching code.
+
+# --- Marker (OCR + structure) ---
+marker:
+  # Use Marker's LLM-assisted mode for better layout / table / equation handling.
+  # Routed to local Ollama via llm_service below; no Gemini key needed.
+  # Disabled on 16 GB hosts: qwen2.5vl:7b co-resident with Surya OCR exhausts RAM.
+  use_llm: false
+  # Marker LLM backend. Fully-qualified class path is what marker-pdf expects.
+  llm_service: marker.services.ollama.OllamaService
+  ollama_base_url: http://localhost:11434
+  # Vision-capable model — Marker hands page images to the LLM for tables/equations/layout.
+  ollama_model: qwen2.5vl:7b
+  # Output format from Marker. We always want markdown; json is useful for debug.
+  output_format: markdown        # markdown | json | html
+  also_emit_json: true           # write structured json next to markdown for debugging
+  # Force OCR on every page (slower but safer for poor scans). false = let Marker decide.
+  force_ocr: true
+  # Language hint(s) for the OCR engine.
+  languages: ["en"]
+  # Device: auto | cuda | cpu | mps
+  device: auto
+  # Per-page page-range override, e.g. "0-9" for the first 10 pages. null = whole book.
+  page_range: null
+  # Surya recognition batch size. Default in marker is 32 on GPU, which OOMs
+  # on 8 GB cards with dense / long books. 4 is the safest setting on a
+  # 16 GB-RAM host with a long book (15k+ recognition windows); raise toward
+  # 16 once you confirm the run completes, 32 only on 12 GB+ GPU and 32 GB RAM.
+  recognition_batch_size: 4
+
+# --- Structure refinement / cleaner ---
+cleaner:
+  fix_hyphenation: true          # merge "exam-\nple" -> "example"
+  fix_soft_linebreaks: true      # join mid-sentence wraps inside paragraphs
+  strip_repeated_headers_footers: true
+  header_footer_min_pages: 3     # text must appear on >= N pages to count as h/f
+  collapse_whitespace: true      # never alter words, only runs of spaces/blank lines
+  preserve_heading_levels: true  # never demote/promote headings detected by Marker
+
+# --- Optional LLM enhancement layer (structure only, never rewriting) ---
+llm:
+  enabled: true                  # master switch
+  provider: ollama               # openai | anthropic | ollama
+  model: qwen2.5:7b              # text-only model; structural edits don't need vision
+  # Only used for provider=ollama
+  ollama_host: http://localhost:11434
+  # Hard ceiling on tokens spent per chunk; structural fixes need very little context.
+  max_tokens_per_chunk: 1500
+  # Conservative temperature; we want deterministic structural decisions.
+  temperature: 0.0
+  # The LLM is only allowed to relabel heading levels / split or join paragraphs.
+  # Any response that changes word-content is rejected (see llm_enhancer.py).
+  allowed_operations:
+    - retag_heading
+    - merge_paragraph
+    - split_paragraph
+
+# --- EPUB build ---
+epub:
+  backend: ebooklib              # ebooklib | pandoc
+  title: null                    # null => derive from filename
+  author: "Unknown Author"
+  language: en
+  publisher: "scan-to-epub"
+  # Split chapters in the EPUB on this markdown heading level (1 = #, 2 = ##).
+  chapter_split_level: 1
+  # Include a generated nav/TOC.
+  include_toc: true
+
+# --- Paths ---
+paths:
+  input_dir: input
+  output_dir: output
+  temp_dir: temp
+  log_dir: logs
+
+# --- Runtime ---
+runtime:
+  debug: false                   # extra dumps + keep temp files
+  keep_temp: false               # if true, /temp is not cleaned on success

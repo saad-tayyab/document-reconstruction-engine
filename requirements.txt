@@ -1,0 +1,19 @@
+# --- Core pipeline ---
+marker-pdf>=0.3.0          # OCR + layout + reading-order engine
+ebooklib>=0.18             # EPUB writer (default backend)
+markdown>=3.5              # markdown -> XHTML for ebooklib
+beautifulsoup4>=4.12       # HTML manipulation for EPUB post-processing
+PyYAML>=6.0                # config.yaml loader
+tqdm>=4.66                 # progress bars in marker
+requests>=2.31             # Ollama HTTP client
+
+# --- Optional pandoc backend ---
+pypandoc>=1.13             # only needed if epub.backend: pandoc
+
+# --- Optional LLM enhancement layer (all gated by config) ---
+openai>=1.40               # provider: openai
+anthropic>=0.34            # provider: anthropic
+
+# --- Torch / accelerate are pulled in transitively by marker-pdf.
+# Install a CUDA-enabled torch first if you want GPU acceleration:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
