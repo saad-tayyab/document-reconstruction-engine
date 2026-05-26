@@ -119,8 +119,13 @@ ipython_config.py
 !/output/.gitkeep
 /temp/*
 !/temp/.gitkeep
+!/temp/book/
 /logs/*
 !/logs/.gitkeep
+
+# --- Regenerable book pipeline outputs ---
+temp/book/marker/raw.json
+temp/book/marker/raw_fixed.md
 
 # --- Generated artefacts ---
 *.debug.json

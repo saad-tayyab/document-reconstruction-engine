@@ -1,0 +1,138 @@
+/*
+ * Apple Books–friendly EPUB styles.
+ * No fixed backgrounds, borders, or faux page margins — the reader controls theme and layout.
+ * See: Apple Books Asset Guide (EPUB 3, semantic HTML, inherit reader colors).
+ */
+
+html {
+    -webkit-text-size-adjust: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    font-size: 1em;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    color: inherit;
+    background: none;
+}
+
+@page {
+    margin: 0;
+}
+
+/* Front / back matter */
+.prose {
+    text-align: left;
+    margin: 0;
+    padding: 0;
+}
+
+.prose h1,
+.prose h2,
+.prose h3 {
+    font-family: inherit;
+    font-weight: 600;
+    line-height: 1.25;
+    margin: 1.25em 0 0.5em;
+}
+
+.prose p {
+    margin: 0.75em 0;
+    text-align: left;
+}
+
+/* Surah block — no page/chapter outer margins */
+.page-container {
+    margin: 0;
+    padding: 0;
+    background: none;
+    max-width: none;
+}
+
+.content-frame {
+    border: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+    background: none;
+}
+
+.surah-number {
+    font-family: inherit;
+    font-size: 1.25em;
+    font-weight: 600;
+    margin: 0 0 0.15em;
+    color: inherit;
+}
+
+.surah-title {
+    font-family: inherit;
+    font-size: 1.1em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    margin: 0 0 1.25em;
+    color: inherit;
+}
+
+.surah-theme {
+    font-size: 0.95em;
+    font-style: italic;
+    line-height: 1.45;
+    margin: 0 0 1.25em;
+    padding: 0;
+    text-align: left;
+    border: none;
+    background: none;
+    color: inherit;
+}
+
+.surah-theme p {
+    margin: 0 0 0.75em;
+}
+
+.surah-theme p:last-child {
+    margin-bottom: 0;
+}
+
+.text-block {
+    margin: 0 0 0.625em;
+    padding: 0;
+    text-align: center;
+}
+
+.verse-segment {
+    display: block;
+    margin: 0.075em 0;
+    padding: 0;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+}
+
+.indent-1 { margin-left: 1em; margin-right: 1em; }
+.indent-2 { margin-left: 2em; margin-right: 2em; }
+.indent-3 { margin-left: 3em; margin-right: 3em; }
+
+.verse-number {
+    font-weight: 600;
+    margin-right: 0.25em;
+}
+
+/* Cover page (Apple Books / EPUB) */
+body[epub|type="cover"],
+body[epub\\:type="cover"] {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.cover img {
+    display: block;
+    width: 100%;
+    max-height: 100vh;
+    margin: 0 auto;
+    object-fit: contain;
+}

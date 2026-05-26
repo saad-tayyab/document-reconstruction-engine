@@ -1,0 +1,118 @@
+Surah  English                      Arabic              Exp Found  Status
+-------------------------------------------------------------------------
+    1  Opening                      Al-Fatiha             7     7  OK
+    2  The Cow                      Al-Baqara           286   286  OK
+    3  House of 'Imran              Al-Imran            200   200  OK
+    4  Women                        Al-Nisa             176   174  MISSING: 67, 68
+    5  The Laden Table              Al-Ma'ida           120   120  OK
+    6  Cattle                       Al-An'am            165   150  MISSING: 127, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165; DUPLICATE: 6, 7, 8, 9
+    7  The Heights                  Al-A'raf            206   206  OK
+    8  The Spoils                   Al-Anfal             75    75  OK
+    9  Repentance                   Al-Tawba            129   129  OK
+   10  Jonah                        Yunus               109   109  OK
+   11  Hud                          Hud                 123   122  MISSING: 30
+   12  Joseph                       Yusuf               111   111  OK
+   13  Thunder                      Al-Ra'd              43    43  OK
+   14  Abraham                      Ibrahim              52    52  OK
+   15  Al-Hijr                      Al-Hijr              99    99  OK
+   16  Bees                         Al-Nahl             128   128  OK
+   17  The Night Journey            Al-Isra             111   111  OK
+   18  The Cave                     Al-Kahf             110   110  OK
+   19  Mary                         Maryam               98    98  OK
+   20  Ta Ha                        Ta-Ha               135   135  OK
+   21  The Prophets                 Al-Anbiya           112   112  OK
+   22  The Pilgrimage               Al-Hajj              78    78  OK
+   23  Believers                    Al-Mu'minun         118   118  OK
+   24  Light                        Al-Nur               64    64  OK
+   25  The One Criterion            Al-Furqan            77    77  OK
+   26  Poets                        Al-Shu'ara          227   163  MISSING: 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183...
+   27  The Ants                     Al-Naml              93    93  OK
+   28  The Story                    Al-Qasas             88    88  OK
+   29  The Spider                   Al-Ankabut           69    69  OK
+   30  The Byzantines               Al-Rum               60    60  OK
+   31  Luqman                       Luqman               34    34  OK
+   32  Prostration                  Al-Sajda             30    29  MISSING: 12
+   33  The Leagued Forces           Al-Ahzab             73    73  OK
+   34  Sheba                        Saba                 54    54  OK
+   35  Originator                   Fatir                45    45  OK
+   36  Ya Sin                       Ya-Sin               83    83  OK
+   37  The Ranks                    Al-Saffat           182   181  MISSING: 9
+   38  Sad                          Sad                  88    88  OK
+   39  Successive Throngs           Al-Zumar             75    75  OK
+   40  Forgiver                     Ghafir               85    85  OK
+   41  Expounded                    Fussilat             54    54  OK
+   42  Counsel                      Al-Shura             53    53  OK
+   43  Embellishment                Al-Zukhruf           89    89  OK
+   44  Smoke                        Al-Dukhan            59    59  OK
+   45  Kneeling                     Al-Jathiya           37    37  OK
+   46  The Dunes                    Al-Ahqaf             35    35  OK
+   47  Muhammad                     Muhammad             38    38  OK
+   48  Victory                      Al-Fath              29    29  OK
+   49  The Walled Rooms             Al-Hujurat           18    18  OK
+   50  Qaf                          Qaf                  45    45  OK
+   51  The Scattering Winds         Al-Dhariyat          60    60  OK
+   52  The Mount                    Al-Tur               49    49  OK
+   53  The Stars                    Al-Najm              62    61  MISSING: 10
+   54  The Moon                     Al-Qamar             55    54  MISSING: 2
+   55  The All-Merciful             Al-Rahman            78    78  OK
+   56  The Inevitable               Al-Waqi'a            96    96  OK
+   57  Iron                         Al-Hadid             29    29  OK
+   58  She Who Argues               Al-Mujadila          22    21  MISSING: 22
+   59  The Amassing                 Al-Hashr             24    24  DUPLICATE: 1, 2, 3, 4
+   60  The Tester                   Al-Mumtahina         13     8  MISSING: 1, 2, 3, 4, 5
+   61  The Battle Line              Al-Saff              14    14  OK
+   62  The Friday Prayer            Al-Jumu'a            11    10  MISSING: 11
+   63  The Hypocrites               Al-Munafiqun         11     9  MISSING: 10, 11
+   64  Defraudment                  Al-Taghabun          18    18  OK
+   65  Divorce                      Al-Talaq             12    12  OK
+   66  The Forswearing              Al-Tahrim            12    12  OK
+   67  Sovereignty                  Al-Mulk              30    30  OK
+   68  The Pen                      Al-Qalam             52    51  MISSING: 33
+   69  The Indisputable             Al-Haqqa             52    52  OK
+   70  The Ascending Pathways       Al-Ma'arij           44    43  MISSING: 9
+   71  Noah                         Nuh                  28    28  OK
+   72  The Jinn                     Al-Jinn              28    26  MISSING: 22, 24
+   73  The Enwrapped                Al-Muzzammil         20    20  OK
+   74  The Cloaked                  Al-Muddaththir       56    56  OK
+   75  The Resurrection             Al-Qiyama            40    39  MISSING: 26
+   76  Man                          Al-Insan             31    30  MISSING: 8
+   77  The Winds Unleashed          Al-Mursalat          50    50  OK
+   78  The Tiding                   Al-Naba              40    40  OK
+   79  The Soul-Renders             Al-Nazi'at           46    46  OK
+   80  He Frowned                   Abasa                42    40  MISSING: 35, 36
+   81  The Final Enwrapping         Al-Takwir            29    29  OK
+   82  The Shattering               Al-Infitar           19    19  OK
+   83  The Stinters                 Al-Mutaffifin        36    36  OK
+   84  The Splitting Asunder        Al-Inshiqaq          25    25  OK
+   85  Constellations               Al-Buruj             22    22  OK
+   86  The Nightcomer               Al-Tariq             17    17  OK
+   87  The Most High                Al-A'la              19    19  OK
+   88  The Whelming Doom            Al-Ghashiya          26    26  OK
+   89  The Dawn                     Al-Fajr              30    30  OK
+   90  The City                     Al-Balad             20    20  OK
+   91  The Sun                      Al-Shams             15    15  OK
+   92  The Night                    Al-Layl              21    21  OK
+   93  The Blazing Morning          Al-Duha              11    11  OK
+   94  Open Breast                  Al-Sharh              8     8  OK
+   95  The Fig                      Al-Tin                8     8  OK
+   96  Cell-Masses Clinging         Al-Alaq              19    19  OK
+   97  Destiny                      Al-Qadr               5     5  OK
+   98  The Living Clear Proof       Al-Bayyina            8     8  OK
+   99  The Earthquake               Al-Zalzala            8     8  OK
+  100  The Battle-Chargers          Al-Adiyat            11    11  OK
+  101  The Hammerer                 Al-Qari'a            11    11  OK
+  102  Competing for Worldly Gain   Al-Takathur           8     8  OK
+  103  End of the Day               Al-Asr                3     3  OK
+  104  The Slanderer                Al-Humaza             9     9  OK
+  105  The War Elephant             Al-Fil                5     5  OK
+  106  Quraysh                      Quraysh               4     4  OK
+  107  Simplest Household Things    Al-Ma'un              7     7  OK
+  108  Abundance                    Al-Kawthar            3     3  OK
+  109  Unbelievers                  Al-Kafirun            6     6  OK
+  110  Victorious Help              Al-Nasr               3     3  OK
+  111  Tight-Wound Fiber            Al-Masad              5     5  OK
+  112  Sincerity                    Al-Ikhlas             4     4  OK
+  113  Daybreak                     Al-Falaq              5     5  OK
+  114  Men                          Al-Nas                6     6  OK
+
+Summary: 95/114 surahs OK

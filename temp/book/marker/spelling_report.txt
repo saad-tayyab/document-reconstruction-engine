@@ -1,0 +1,2905 @@
+Quran Translation — Spelling & Grammar Report
+============================================================
+Source: raw_cleaned.md
+Words checked: 124051
+Words skipped (allowlist / Arabic / short): 56907
+Unique suspected misspellings: 574
+Grammar issues: 0
+
+NOTE: Surah English/Arabic names and Arabic script are excluded.
+      Review flagged words — many may be valid archaic or transliterated English.
+
+SPELLING
+------------------------------------------------------------
+
+  a-kindling  (×2)
+    Suggestions: enkindling, kindling, rekindling
+    First seen:  15 Al-Hijr, v.29
+    Context:     …have well formed him and blown into him a-kindling of My spirit, fall all of you down pros…
+
+  a-throwing  (×1)
+    Suggestions: throwing
+    First seen:  77 The Winds Unleashed, v.2
+    Context:     …2.  So by the raging Gales a-throwing!…
+
+  aboil  (×1)
+    Suggestions: boil
+    First seen:  44 Smoke, v.48
+    Context:     …om high above the chastisement of water aboil:…
+
+  above-named  (×1)
+    Suggestions: (no suggestions)
+    First seen:  33 The Leagued Forces, v.52
+    Context:     …ver be lawful for you to wed beyond the above-named; Nor to change any wives for them, even…
+
+  Abu  (×2)
+    Suggestions: tabu, abs, ab, aba, abut
+    First seen:  Front Matter
+    Context:     … to the most successful of mankind, for Abu Lahab was brother to the father of the …
+
+  aburst  (×1)
+    Suggestions: burst
+    First seen:  100 The Battle-Chargers, v.1
+    Context:     …chargers full charging to lungs working aburst!…
+
+  ade  (×1)
+    Suggestions: ace, ede, ape, adm, ale
+    First seen:  12 Joseph, v.42
+    Context:     …ade the man forget to mention him to his ma…
+
+  after-generations  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.189
+    Context:     … solace in, and so too, down to all the after-generations:…
+
+  agaze  (×2)
+    Suggestions: agave, gaze, agape, agate, amaze
+    First seen:  75 The Resurrection, v.23
+    Context:     …23.  At their Lord wholly agaze.…
+
+  agreed-upon  (×1)
+    Suggestions: (no suggestions)
+    First seen:  26 Poets, v.38
+    Context:     …e assembled to the appointed time of an agreed-upon day…
+
+  al-'Angabut  (×1)
+    Suggestions: al-ankabut
+    First seen:  Front Matter
+    Context:     … Story (al-Qasas) 385
+- 29. The Spider (al-'Angabut) 396
+- 30. The Byzantines (al-Rum) 404
+…
+
+  al-Bagara  (×1)
+    Suggestions: al-baqara
+    First seen:  Front Matter
+    Context:     … 1. Opening (al-Fatiha) 1
+- 2. The Cow (al-Bagara) 2
+- 3. The House of 'Imran (Al 'Imran)…
+
+  al-Hagga  (×1)
+    Suggestions: al-haqqa
+    First seen:  Front Matter
+    Context:     … (al-Qalam) 564
+- 69. The Indisputable (al-Hagga) 566
+- 70. The Ascending Pathways (al-M…
+
+  al-Mu'min  (×1)
+    Suggestions: al-mu'minun
+    First seen:  Front Matter
+    Context:     …s (al-Zumar) 458
+- 40. Forgiver (Ghafir/al-Mu'min) 467
+- 41. Expounded (Fussilat) 477
+- 4…
+
+  al-Munafigun  (×1)
+    Suggestions: al-munafiqun
+    First seen:  Front Matter
+    Context:     …r (al-Jumu'a) 553
+- 63. The Hypocrites (al-Munafigun) 554
+- 64. Defraudment (al-Taghabun) 55…
+
+  ALIF  (×13)
+    Suggestions: calif, alit, ali, kalif
+    First seen:  2 The Cow, v.1
+    Context:     …ALIF LAM MIM…
+
+  all-aware  (×20)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.35
+    Context:     …hem; Verily Allah was ever all-knowing, all-aware.…
+
+  all-blighting  (×1)
+    Suggestions: (no suggestions)
+    First seen:  54 The Moon, v.48
+    Context:     …eir faces: 'Taste the dire touch of the all-blighting hell-inferno.'…
+
+  all-bounteous  (×1)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.27
+    Context:     …vine Being remains, supreme in majesty, all-bounteous in favor;…
+
+  all-clement  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.101
+    Context:     …et them be. And Allah is all-forgiving, all-clement in forbearance.…
+
+  all-comprising  (×1)
+    Suggestions: (no suggestions)
+    First seen:  77 The Winds Unleashed, v.25
+    Context:     …25.  Have We not made the earth an all-comprising fold…
+
+  All-creating  (×2)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.86
+    Context:     …86.  Verily your Lord is the All-creating, the All-knowing.…
+
+  all-devouring  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.133
+    Context:     ….  So We loosed on them the deluge, and all-devouring locusts, and ticks, frogs, and blood, d…
+
+  all-encompassing  (×5)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.146
+    Context:     …'Your Lord is of vast all-encompassing mercy,…
+
+  All-exalted  (×3)
+    Suggestions: (no suggestions)
+    First seen:  22 The Pilgrimage, v.62
+    Context:     …purest falsehood; And that Allah is the All-exalted, the Supreme.…
+
+  all-expounding  (×1)
+    Suggestions: (no suggestions)
+    First seen:  36 Ya Sin, v.12
+    Context:     …e We preserved to the last detail in an all-expounding primal record.…
+
+  All-forgiving  (×86)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …ibly Powerful against His foes, and the All-forgiving to His friends and to anyone who repent…
+
+  all-gracious  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.77
+    Context:     …77.  Verily it is a noble all-gracious Quran;…
+
+  All-graciously  (×1)
+    Suggestions: (no suggestions)
+    First seen:  52 The Mount, v.28
+    Context:     …Verily He is the All-graciously Kind, the Compassionate.'…
+
+  All-great  (×1)
+    Suggestions: (no suggestions)
+    First seen:  31 Luqman, v.30
+    Context:     …llah is the Supreme in Sovereignty, the All-great.…
+
+  All-hearing  (×43)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.127
+    Context:     …Verily You are the All-hearing, the All-knowing.…
+
+  all-heeding  (×1)
+    Suggestions: (no suggestions)
+    First seen:  50 Qaf, v.17
+    Context:     …17.  When the two all-heeding angels catch everything…
+
+  all-incinerating  (×1)
+    Suggestions: (no suggestions)
+    First seen:  74 The Cloaked, v.26
+    Context:     …26.  I shall roast him in the all-incinerating hell-inferno;…
+
+  All-knowing  (×99)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …ll. Shows the triumph of turning to the All-knowing who nothing happens but through His wil…
+
+  all-laudable  (×11)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.266
+    Context:     …ow well that Allah is free of any need, all-laudable in bounty.…
+
+  all-near  (×1)
+    Suggestions: (no suggestions)
+    First seen:  34 Sheba, v.50
+    Context:     …all-near to both the saved and damned.'…
+
+  all-pardoning  (×3)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.43
+    Context:     …Verily ever was Allah all-pardoning, all-forgiving.…
+
+  all-penetrating  (×1)
+    Suggestions: (no suggestions)
+    First seen:  52 The Mount, v.27
+    Context:     …hielded us from the chastisement of the all-penetrating seething hellfire.…
+
+  all-powerful  (×28)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …luminates them with knowledge, is their all-powerful Protector and friend, knows all things,…
+
+  all-powerfully  (×1)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.64
+    Context:     …64.  Say: 'Allah all-powerfully saves you from them and from every drea…
+
+  All-praiseworthy  (×2)
+    Suggestions: (no suggestions)
+    First seen:  22 The Pilgrimage, v.24
+    Context:     … of words: And guided to the way of the All-praiseworthy Beyond Praise.…
+
+  all-present  (×4)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.117
+    Context:     …And You are an all-present witness over everything.…
+
+  all-protecting  (×5)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.155
+    Context:     …You are our all-protecting friend and guardian,…
+
+  all-purified  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.79
+    Context:     …79.  None may even touch it but the all-purified angels;…
+
+  All-ruling  (×2)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …e 'in a seat supremely perfect, with an All-ruling King, utter in power.'…
+
+  all-satisfying  (×1)
+    Suggestions: (no suggestions)
+    First seen:  76 Man, v.18
+    Context:     …18.  An all-satisfying spring therein named Salsabil.…
+
+  all-seeing  (×19)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.58
+    Context:     …Verily Allah was ever all-hearing, all-seeing.…
+
+  All-subtly  (×5)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.103
+    Context:     … all vision; and He is the Impenetrably All-subtly Knowing, the All-aware.…
+
+  all-sufficing  (×2)
+    Suggestions: (no suggestions)
+    First seen:  8 The Spoils, v.62
+    Context:     …o but deceive you, verily Allah is your all-sufficing Protector:…
+
+  all-tender  (×5)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.143
+    Context:     … your faith: Verily Allah is to mankind all-tender and compassionate.…
+
+  all-wise  (×89)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     … behind; A mighty sending down from One all-wise, laudable beyond compare" (41.41–42). A…
+
+  Allaware  (×1)
+    Suggestions: delaware
+    First seen:  Front Matter
+    Context:     …e sapiently wise Quran sent down by the Allaware, who brings all things to their foresee…
+
+  already-named  (×11)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.3
+    Context:     …a contented happiness until an already-named term;…
+
+  angel-borne  (×1)
+    Suggestions: (no suggestions)
+    First seen:  32 Prostration, v.5
+    Context:     …rising up angel-borne back to Him at a mighty inclined ascent…
+
+  ankleted  (×1)
+    Suggestions: antlered, anklet's, anklets, anklet
+    First seen:  24 Light, v.31
+    Context:     …men's undress; Nor let them stamp their ankleted feet to make known what they conceal of…
+
+  another's  (×3)
+    Suggestions: anther's
+    First seen:  2 The Cow, v.283
+    Context:     …But if one of you instead accepts another's word on trust, then let him who has bee…
+
+  aquake  (×2)
+    Suggestions: aquae, quake
+    First seen:  23 Believers, v.60
+    Context:     …o always give what they may with hearts aquake with fear that to their Lord do they re…
+
+  astare  (×1)
+    Suggestions: astarte, stare, astaire
+    First seen:  70 The Ascending Pathways, v.36
+    Context:     …rush up headlong in your face with eyes astare;…
+
+  ayb  (×1)
+    Suggestions: arb, ayr, ab, ay, abb
+    First seen:  29 The Spider, v.36
+    Context:     …And to Midian We sent their brother Shuʻayb.…
+
+  AYN  (×2)
+    Suggestions: ayr, awn, ay, ain, ann
+    First seen:  19 Mary, v.1
+    Context:     … Merciful and Compassionate: KAF HA YA 'AYN SĀD…
+
+  Azar  (×1)
+    Suggestions: adar, bazar, lazar, ajar, afar
+    First seen:  6 Cattle, v.73
+    Context:     …when Abraham said to his father Azar:…
+
+  Badr  (×2)
+    Suggestions: bar, qadr, sadr, bard, bade
+    First seen:  Front Matter
+    Context:     … The vastly outnumbered Muslim force at Badr only won the victory through Allah's do…
+
+  balance-scale  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …s aside the veil from the divinely just balance-scale on which men will be weighed. Its resul…
+
+  bald-faced  (×2)
+    Suggestions: baldfaced
+    First seen:  24 Light, v.11
+    Context:     …the bald-faced lie of her inchastity…
+
+  battle-cry  (×1)
+    Suggestions: (no suggestions)
+    First seen:  17 The Night Journey, v.64
+    Context:     … your ever-changing voice; And give the battle-cry against them with your whole horse and …
+
+  battle-fury  (×1)
+    Suggestions: (no suggestions)
+    First seen:  21 The Prophets, v.80
+    Context:     … you, to protect you from one another's battle-fury;…
+
+  battle-hands  (×1)
+    Suggestions: (no suggestions)
+    First seen:  59 The Amassing, v.2
+    Context:     … your merciless foes, and stretch their battle-hands and tongues against you with injury; An…
+
+  battle-legions  (×1)
+    Suggestions: (no suggestions)
+    First seen:  33 The Leagued Forces, v.9
+    Context:     …ssing of Allah upon you, when attacking battle-legions reached you, and We loosed on them a di…
+
+  battle-posts  (×1)
+    Suggestions: (no suggestions)
+    First seen:  3 House Of &#X27;Imran, v.121
+    Context:     …folk, arranging for the believers their battle-posts;…
+
+  battle-steel  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …t they devote their wealth, forces, and battle-steel to His path to combat His foes. Warns a…
+
+  battlement-wall  (×1)
+    Suggestions: (no suggestions)
+    First seen:  57 Iron, v.13
+    Context:     …Then a high battlement-wall with a mighty door shall be struck thun…
+
+  beaute  (×1)
+    Suggestions: beaune, beaut, beauts, beauty
+    First seen:  2 The Cow, v.240
+    Context:     …The such if they the mackets beaute…
+
+  bedizenment  (×2)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.14
+    Context:     …s the paltry life of this world and its bedizenment, We shall requite them their good works…
+
+  behi  (×1)
+    Suggestions: beni
+    First seen:  36 Ya Sin, v.75
+    Context:     …, sthemselves shall be a host in legion behi…
+
+  besottedness  (×1)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.72
+    Context:     …72.  By your whole life—Verily in their besottedness were they blindly lost in a daze!…
+
+  Bestower  (×2)
+    Suggestions: bestowed
+    First seen:  Front Matter
+    Context:     …even slight repentance, and the supreme Bestower of favors, bounty, and blessings on a s…
+
+  better-folks  (×2)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.82
+    Context:     …Verily they are a miserable handful of "better-folks"…
+
+  bewitchery  (×7)
+    Suggestions: bewitched, bewitches, witchery
+    First seen:  6 Cattle, v.7
+    Context:     …'This is naught but open bewitchery.'…
+
+  biasedly  (×1)
+    Suggestions: basely, biased, unbiasedly
+    First seen:  24 Light, v.50
+    Context:     …s—Or do they fear that Allah will judge biasedly against them, and His messenger? Rather…
+
+  biding-place  (×13)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.36
+    Context:     … one another: And you shall have a fair biding-place on earth, and passing enjoyment till a …
+
+  bindingly  (×4)
+    Suggestions: blindingly
+    First seen:  2 The Cow, v.246
+    Context:     …ou haply not fight,\neven were fighting bindingly prescribed upon you?'…
+
+  bindingness  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.84
+    Context:     …And yet more, you confirmed its bindingness on you,…
+
+  black-fall  (×1)
+    Suggestions: blackball
+    First seen:  17 The Night Journey, v.78
+    Context:     …e passing of the sun's high noon to the black-fall of night; And the recital of dawn; Veri…
+
+  blackest-grimace  (×1)
+    Suggestions: (no suggestions)
+    First seen:  96 Cell-Masses Clinging, v.15
+    Context:     … not, We will wrench him by his brow in blackest-grimace to his hellish fate;…
+
+  blacknesses  (×1)
+    Suggestions: blackness's
+    First seen:  24 Light, v.40
+    Context:     …Of blacknesses a multitude, one upon another;…
+
+  blood-shot  (×1)
+    Suggestions: bloodshot
+    First seen:  14 Abraham, v.16
+    Context:     …And he shall be given water of blood-shot pus to drink;…
+
+  body-armor  (×1)
+    Suggestions: (no suggestions)
+    First seen:  14 Abraham, v.50
+    Context:     …50.  Their "full body-armor" of molten searing stinking pitch, thei…
+
+  body-penetrating  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.42
+    Context:     …42.  In body-penetrating seething hell-pain and boiling water;…
+
+  bow-lengths  (×1)
+    Suggestions: (no suggestions)
+    First seen:  53 The Stars, v.9
+    Context:     …9.  So he was at two bow-lengths, or even closer;…
+
+  bramble-rubbish  (×1)
+    Suggestions: (no suggestions)
+    First seen:  54 The Moon, v.31
+    Context:     …le blasting Cry; And they were like the bramble-rubbish gathered by a herdsman to fence round h…
+
+  bridle-bit  (×1)
+    Suggestions: (no suggestions)
+    First seen:  17 The Night Journey, v.62
+    Context:     …ion Day, I shall certainly put a riding bridle-bit in the mouth of his descendants, save f…
+
+  broken-spiritedness  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.61
+    Context:     …were humiliation and broken-spiritedness, and they came back having incurred utt…
+
+  burningly  (×1)
+    Suggestions: burning, burnings, cunningly, warningly, boringly
+    First seen:  2 The Cow, v.96
+    Context:     …Any of them burningly wishes if only he could have his life p…
+
+  called-on  (×1)
+    Suggestions: (no suggestions)
+    First seen:  35 Originator, v.18
+    Context:     …it would be borne at all, even were the called-on of nearest kin.…
+
+  camel-hair  (×1)
+    Suggestions: camelhair
+    First seen:  16 Bees, v.80
+    Context:     …from their sheep-fleece, camel-hair, and goat-wool furnishings and enjoymen…
+
+  camel-load  (×2)
+    Suggestions: (no suggestions)
+    First seen:  12 Joseph, v.65
+    Context:     …l our brother, and so get another whole camel-load:…
+
+  camel-mount  (×1)
+    Suggestions: (no suggestions)
+    First seen:  8 The Spoils, v.42
+    Context:     …ey, and they were on the far, and their camel-mount guarded caravan of goods well behind th…
+
+  celestial-inscribed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  80 He Frowned, v.13
+    Context:     …13.  In celestial-inscribed pages high in honor;…
+
+  cell-mass  (×5)
+    Suggestions: cell-masses
+    First seen:  22 The Pilgrimage, v.5
+    Context:     …then stranger still, from an unfolding cell-mass…
+
+  chain-mail  (×2)
+    Suggestions: (no suggestions)
+    First seen:  21 The Prophets, v.80
+    Context:     …0.  And We taught him the fashioning of chain-mail armor for you, to protect you from one …
+
+  charcoal-black  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.43
+    Context:     …43.  And shade of charcoal-black smoke;…
+
+  city-gate  (×2)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.58
+    Context:     …And enter the city-gate…
+
+  clasp-locks  (×1)
+    Suggestions: (no suggestions)
+    First seen:  47 Muhammad, v.24
+    Context:     …bly rank hard hearts their own terrible clasp-locks?…
+
+  clear-seeing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  48 Victory, v.24
+    Context:     …And Allah was ever clear-seeing…
+
+  clear-sighted  (×5)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.24
+    Context:     …and the clear-sighted and well-hearing:…
+
+  collaterals  (×1)
+    Suggestions: collateral, collateral's
+    First seen:  2 The Cow, v.283
+    Context:     …journeying and find no scribe, then any collaterals taken in hand may insure deferred payme…
+
+  committer  (×2)
+    Suggestions: committed, committee
+    First seen:  20 Taha, v.74
+    Context:     …74.  'Verily whoso comes to his Lord a committer of idolatrous crime, truly his shall be…
+
+  committers  (×30)
+    Suggestions: committees
+    First seen:  Front Matter
+    Context:     …y godfearing, and exhorts idolators and committers of crimes who oppose the message to rec…
+
+  compense  (×2)
+    Suggestions: cowpens, compose, commence, compete, condense
+    First seen:  9 Repentance, v.82
+    Context:     …in compense for what they have earned.…
+
+  conciled  (×1)
+    Suggestions: compiled, concise, confined, coiled, coincided
+    First seen:  8 The Spoils, v.63
+    Context:     …but Allah conciled between them;…
+
+  confoundment  (×1)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.9
+    Context:     …ing they are insisting on, to their own confoundment.…
+
+  conjecturers  (×1)
+    Suggestions: conjecture's, conjecturer, conjectures
+    First seen:  51 The Scattering Winds, v.10
+    Context:     …10.  Perished be the empty conjecturers!…
+
+  corrupters  (×2)
+    Suggestions: corrupter
+    First seen:  2 The Cow, v.12
+    Context:     …12.  Verily are they the corrupters, but are not even aware.…
+
+  crushing-tight  (×1)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.13
+    Context:     ….  And when they are flung into a place crushing-tight thereof, hands bound fast to necks,…
+
+  curved-up  (×1)
+    Suggestions: (no suggestions)
+    First seen:  36 Ya Sin, v.39
+    Context:     …he moon stages, until it returns like a curved-up shriveled palm branch.…
+
+  dark-piercing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  86 The Nightcomer, v.3
+    Context:     …3.  The ascendent star of dark-piercing brightness!…
+
+  darknesses  (×14)
+    Suggestions: darkness's
+    First seen:  2 The Cow, v.257
+    Context:     …He brings them out of deepest darknesses into light.…
+
+  date-stone  (×6)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.49
+    Context:     …ey shall not be wronged the thread of a date-stone.…
+
+  deadly-penetrating  (×1)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.27
+    Context:     … And jinn We created not long before of deadly-penetrating fire.…
+
+  Death-cloud  (×1)
+    Suggestions: (no suggestions)
+    First seen:  27 The Ants, v.1
+    Context:     …the Day of the Overspreading Death-cloud took them;…
+
+  debt-ridden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.60
+    Context:     …uying their freedom from slavery, those debt-ridden,…
+
+  deep-rooted  (×1)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.77
+    Context:     …77.  So He repaid them with deep-rooted sick hypocrisy in their hearts till the…
+
+  destructions  (×1)
+    Suggestions: destruction, destruction's
+    First seen:  25 The One Criterion, v.14
+    Context:     …but endless successive destructions!'…
+
+  Dhul  (×3)
+    Suggestions: shul
+    First seen:  18 The Cave, v.83
+    Context:     …83.  And they ask you of Dhul Qarnayn. Say, 'I shall recite to you of…
+
+  Distinguishers  (×1)
+    Suggestions: distinguishes
+    First seen:  77 The Winds Unleashed, v.4
+    Context:     …4.  So by the angelic Distinguishers of True from False;…
+
+  divinely-sent  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.75
+    Context:     …The Christ son of Mary was naught but a divinely-sent messenger, whom all other messengers ha…
+
+  dog-voices  (×1)
+    Suggestions: (no suggestions)
+    First seen:  23 Believers, v.108
+    Context:     …108.  He shall say: 'Hush your dog-voices in it!…
+
+  down-coming  (×1)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.25
+    Context:     … shall be split asunder with thunderous down-coming canopies of widening clouds, and all th…
+
+  dust-bearing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.22
+    Context:     …22.  And We have loosed impregnating dust-bearing winds, and thus sent down purest water …
+
+  dyed-wool  (×1)
+    Suggestions: (no suggestions)
+    First seen:  101 The Hammerer, v.5
+    Context:     ….  And mountains shall be like feathery dyed-wool fluffed up by blows!…
+
+  each's  (×1)
+    Suggestions: leach's, reach's, teach's, peach's, beach's
+    First seen:  54 The Moon, v.28
+    Context:     … divided between them and the camel: At each's turn, none else may come.…
+
+  earth-dug  (×1)
+    Suggestions: (no suggestions)
+    First seen:  12 Joseph, v.9
+    Context:     …hrow him into the darkest depths of the earth-dug cistern, and he will be found and picke…
+
+  earth-shaking  (×1)
+    Suggestions: earthshaking
+    First seen:  29 The Spider, v.34
+    Context:     …ending down on the folk of this town an earth-shaking devastation from the sky for the godles…
+
+  earthful  (×1)
+    Suggestions: mirthful, earful, artful, earthnut, deathful
+    First seen:  3 House Of &#X27;Imran, v.91
+    Context:     …an earthful of gold would not be accepted from a si…
+
+  embassage  (×2)
+    Suggestions: massage
+    First seen:  6 Cattle, v.42
+    Context:     …42.  Now truly did We send embassage to a great many nations in all times be…
+
+  empty-headed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.66
+    Context:     … his people said: 'Verily we see you in empty-headed folly, and certainly deem you of the li…
+
+  enem  (×1)
+    Suggestions: enemy, enema
+    First seen:  61 The Battle Line, v.14
+    Context:     … aided those who believed against their enem and it was they who were victorious.…
+
+  Ever-bountiful  (×3)
+    Suggestions: (no suggestions)
+    First seen:  3 House Of &#X27;Imran, v.8
+    Context:     …Verily You alone are the Ever-bountiful Giver.…
+
+  ever-changing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  17 The Night Journey, v.64
+    Context:     …ction whoever you can of them with your ever-changing voice; And give the battle-cry against …
+
+  ever-compassing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  13 Thunder, v.11
+    Context:     ….  Each has succeeding shifts of angels ever-compassing him round, fore and aft, who watch over…
+
+  ever-forgetful  (×1)
+    Suggestions: (no suggestions)
+    First seen:  82 The Shattering, v.6
+    Context:     …6.  O ever-forgetful Man: What has deluded you about your ma…
+
+  ever-forgiving  (×4)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.64
+    Context:     …giveness for them, they had found Allah ever-forgiving,…
+
+  ever-godfearing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.155
+    Context:     …for those who are ever-godfearing…
+
+  ever-high  (×1)
+    Suggestions: (no suggestions)
+    First seen:  104 The Slanderer, v.6
+    Context:     …6.  The hellfire of Allah mounted ever-high with fuel!…
+
+  ever-increasing  (×2)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …ess him and give him peace) of vast and ever-increasing good in this world and the next, and of…
+
+  ever-powerful  (×1)
+    Suggestions: overpowerful
+    First seen:  12 Joseph, v.101
+    Context:     …You are my ever-powerful Friend and Protector\nin this world and…
+
+  ever-present  (×1)
+    Suggestions: (no suggestions)
+    First seen:  41 Expounded, v.53
+    Context:     …r Lord not wholly suffice that He is an ever-present witness over everything?…
+
+  ever-protecting  (×2)
+    Suggestions: overprotecting
+    First seen:  3 House Of &#X27;Imran, v.68
+    Context:     …And Allah is the ever-protecting friend of true believers.…
+
+  Ever-providing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  51 The Scattering Winds, v.58
+    Context:     …58.  Verily Allah is the Ever-providing; the insuperably Powerful of indestruct…
+
+  ever-renewed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.60
+    Context:     …'Eat and drink of Allah's ever-renewed provision,…
+
+  ever-repentant  (×2)
+    Suggestions: (no suggestions)
+    First seen:  38 Sad, v.44
+    Context:     …: How splendid a servant, verily he was ever-repentant in sincerity and love.…
+
+  ever-repenting  (×1)
+    Suggestions: (no suggestions)
+    First seen:  38 Sad, v.30
+    Context:     …; How splendid a servant: Verily was he ever-repenting in love and sincerity from any error.…
+
+  ever-shadowing  (×1)
+    Suggestions: overshadowing
+    First seen:  4 Women, v.38
+    Context:     …And whoever's ever-shadowing companion is the Devil, how evil indeed…
+
+  ever-spending  (×1)
+    Suggestions: overspending
+    First seen:  3 House Of &#X27;Imran, v.17
+    Context:     …d. the humbly devoted in adoration, the ever-spending of their wealth for good, and those who…
+
+  ever-worshipping  (×1)
+    Suggestions: (no suggestions)
+    First seen:  66 The Forswearing, v.5
+    Context:     …ving, humble in devotion, oft-penitent, ever-worshipping,…
+
+  everpresent  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …, the Creator of the Constellations and everpresent witness to everything, shall seize with…
+
+  exaltedly  (×2)
+    Suggestions: exalted, excitedly, elatedly
+    First seen:  22 The Pilgrimage, v.67
+    Context:     …Verily you are upon mighty guidance exaltedly straight.…
+
+  exaltedness  (×1)
+    Suggestions: elatedness
+    First seen:  Front Matter
+    Context:     … takes it up. Expounds Allah's Oneness, exaltedness above partner or offspring, limitless p…
+
+  exquisite-worked  (×1)
+    Suggestions: (no suggestions)
+    First seen:  76 Man, v.21
+    Context:     …21.  Appareled in exquisite-worked sheer green silk and shining brocade, a…
+
+  faintheartedly  (×1)
+    Suggestions: fainthearted
+    First seen:  8 The Spoils, v.43
+    Context:     …had He showed you them as many, you had faintheartedly faltered and fallen out among yourselve…
+
+  fair-flown  (×1)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.112
+    Context:     …covertly inspiring one another with fair-flown words…
+
+  fair-seeming  (×3)
+    Suggestions: (no suggestions)
+    First seen:  23 Believers, v.53
+    Context:     …f their faith between them into massive fair-seeming fragments, each faction exulting in its…
+
+  fair-wrought  (×2)
+    Suggestions: (no suggestions)
+    First seen:  22 The Pilgrimage, v.30
+    Context:     …and shun fair-wrought lies proffered as truth;…
+
+  false-worshipping  (×2)
+    Suggestions: (no suggestions)
+    First seen:  31 Luqman, v.11
+    Context:     …Rather, false-worshipping wrongdoers are plainly lost astray.…
+
+  famishment  (×1)
+    Suggestions: banishment, ravishment
+    First seen:  9 Repentance, v.120
+    Context:     … the slightest thirst nor weariness nor famishment in the path of Allah, nor leave a singl…
+
+  far-fetched  (×3)
+    Suggestions: farfetched
+    First seen:  25 The One Criterion, v.33
+    Context:     …33.  And they bring you no far-fetched objection well-polished, save We vouchs…
+
+  far-flung  (×5)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     … unmistakable signs of truth in all the far-flung directions, and in their very selves. T…
+
+  far-stretching  (×1)
+    Suggestions: (no suggestions)
+    First seen:  102 Competing For Worldly Gain, v.2
+    Context:     …2.  Until you pay your final "visit" to far-stretching graveyards.…
+
+  fast-knotted  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.256
+    Context:     …of the fast-knotted loop that can never even begin to break…
+
+  fatally-piercing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  105 The War Elephant, v.4
+    Context:     …4.  Raining down on them hails of fatally-piercing stones of fired-clay;…
+
+  feast-day  (×2)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.114
+    Context:     …-laden table from the sky to be ours, a feast-day for the very first of us to the very la…
+
+  feast-lottery  (×3)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.219
+    Context:     …219.  They ask you about wine and the feast-lottery.…
+
+  fighting-hands  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.77
+    Context:     …'Stay your fighting-hands for the present,…
+
+  Fire-strikers  (×1)
+    Suggestions: (no suggestions)
+    First seen:  100 The Battle-Chargers, v.2
+    Context:     …2.  So by the Fire-strikers with thundering hoofs lighting with spa…
+
+  fired-clay  (×1)
+    Suggestions: (no suggestions)
+    First seen:  105 The War Elephant, v.4
+    Context:     …hem hails of fatally-piercing stones of fired-clay;…
+
+  firm-anchoring  (×9)
+    Suggestions: (no suggestions)
+    First seen:  13 Thunder, v.3
+    Context:     …d the earth, and set in it a great many firm-anchoring mountains, and rivers;…
+
+  firm-canopied  (×2)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.22
+    Context:     …read for you, and the sky a magnificent firm-canopied edifice; and sent down wondrous water a…
+
+  firm-knotted  (×1)
+    Suggestions: (no suggestions)
+    First seen:  31 Luqman, v.22
+    Context:     …has seized on the firm-knotted loop that can never come undone; And to…
+
+  firm-set  (×1)
+    Suggestions: firmest
+    First seen:  23 Believers, v.13
+    Context:     …re wondrous, made him a sperm drop in a firm-set resting place.…
+
+  flame-blast  (×1)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.35
+    Context:     …35.  He would loose upon you a roaring flame-blast of pure fire, and molten copper, so nev…
+
+  fliction  (×1)
+    Suggestions: fiction, friction, flection
+    First seen:  7 The Heights, v.95
+    Context:     …fliction and prosperity both as a matter of cour…
+
+  food-laden  (×2)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.112
+    Context:     …might your Lord send us down a food-laden table from the sky?'…
+
+  food-offerings  (×1)
+    Suggestions: (no suggestions)
+    First seen:  37 The Ranks, v.91
+    Context:     …s, and said: 'Will you not eat of these food-offerings?…
+
+  fore-tidings  (×3)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.18
+    Context:     …e as may try by stealth to overhear its fore-tidings;…
+
+  fornicatress  (×3)
+    Suggestions: fornicates
+    First seen:  24 Light, v.2
+    Context:     …2.  The fornicatress and fornicator, scourge them each a hun…
+
+  freewomen  (×4)
+    Suggestions: freedwomen
+    First seen:  4 Women, v.25
+    Context:     …cannot afford to marry chaste believing freewomen, let him marry those owned by others of…
+
+  fruit-laden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.141
+    Context:     …has raised up mighty fruit-laden arbors, trellised and untrellised, date…
+
+  full-fledged  (×2)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.111
+    Context:     …but a full-fledged member of…
+
+  full-fleshed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  22 The Pilgrimage, v.36
+    Context:     …36.  And the full-fleshed sacrifice camels have We made for you, …
+
+  full-grown  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.40
+    Context:     …until a full-grown camel should force itself through the e…
+
+  full-length  (×2)
+    Suggestions: (no suggestions)
+    First seen:  33 The Leagued Forces, v.59
+    Context:     …ers to draw close over themselves their full-length head covers: That is surer for them to …
+
+  full-pregnant  (×1)
+    Suggestions: (no suggestions)
+    First seen:  81 The Final Enwrapping, v.4
+    Context:     …4.  And when full-pregnant camels are just left;…
+
+  fully-laden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  36 Ya Sin, v.41
+    Context:     …them\nis that We bore their seed in the fully-laden ark;…
+
+  gale-blast  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.71
+    Context:     …all awfully befall you from your Lord a gale-blast of destruction and all-encompassing wra…
+
+  gale-wind  (×1)
+    Suggestions: (no suggestions)
+    First seen:  3 House Of &#X27;Imran, v.115
+    Context:     …ic life of this world is like that of a gale-wind in which was deathly biting cold that s…
+
+  gibla  (×2)
+    Suggestions: qibla, gila
+    First seen:  2 The Cow, v.142
+    Context:     …y: 'What has turned them round from the gibla they so long faced in prayer?' Say, 'To…
+
+  goat-wool  (×1)
+    Suggestions: (no suggestions)
+    First seen:  16 Bees, v.80
+    Context:     …rom their sheep-fleece, camel-hair, and goat-wool furnishings and enjoyment till a time.…
+
+  godfearingness  (×41)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …Enjoins godfearingness towards Allah Most High through holding…
+
+  godlings  (×10)
+    Suggestions: goslings
+    First seen:  6 Cattle, v.73
+    Context:     …'Can you actually take idols as godlings?…
+
+  great-aunts  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.23
+    Context:     …your aunts and great-aunts, on up, from…
+
+  guidedness  (×2)
+    Suggestions: guardedness
+    First seen:  2 The Cow, v.185
+    Context:     …mankind, and surpassing clear proofs of guidedness vindicating it, and by its comprising t…
+
+  habitants  (×2)
+    Suggestions: habitant, habitats
+    First seen:  9 Repentance, v.113
+    Context:     …me plain by their end that they are the habitants of the fiery blaze.…
+
+  hand-to-neck  (×1)
+    Suggestions: (no suggestions)
+    First seen:  69 The Indisputable, v.30
+    Context:     …30.  'Seize him and shackle him hand-to-neck;…
+
+  hard-hearted  (×2)
+    Suggestions: hardhearted
+    First seen:  Front Matter
+    Context:     …e weak, withholding their rights, being hard-hearted towards them, of mean sordid cheapness,…
+
+  Harut  (×1)
+    Suggestions: hart
+    First seen:  2 The Cow, v.102
+    Context:     …nt down unto the two angels at Babylon, Harut and Marut, while these would never teac…
+
+  he-camels  (×1)
+    Suggestions: (no suggestions)
+    First seen:  77 The Winds Unleashed, v.33
+    Context:     …33.  As if they were bright buff he-camels hurtling past in a flurry;…
+
+  health-giving  (×1)
+    Suggestions: (no suggestions)
+    First seen:  38 Sad, v.42
+    Context:     …ng blows of your foot: This spring is a health-giving wash cooling in relief, and a marvelous…
+
+  heartfully  (×1)
+    Suggestions: hurtfully, harmfully, healthfully, artfully, fearfully
+    First seen:  5 The Laden Table, v.16
+    Context:     …16.  By which Allah guides whoever heartfully pursues…
+
+  heavy-laden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  13 Thunder, v.12
+    Context:     …And He raises forth the clouds heavy-laden with rain.…
+
+  hell-bolts  (×1)
+    Suggestions: (no suggestions)
+    First seen:  104 The Slanderer, v.9
+    Context:     ….  Locked and barred fast with dreadful hell-bolts, wrought massive in length.…
+
+  hell-cankered  (×1)
+    Suggestions: (no suggestions)
+    First seen:  69 The Indisputable, v.36
+    Context:     … 'Nor any food but pooled fetid ooze of hell-cankered skins:…
+
+  hell-chasm  (×1)
+    Suggestions: (no suggestions)
+    First seen:  23 Believers, v.103
+    Context:     …mselves in utter loss, in the glowering hell-chasm shall they abide.…
+
+  hell-chastisement  (×1)
+    Suggestions: (no suggestions)
+    First seen:  16 Bees, v.88
+    Context:     … in horrific chastisement on top of the hell-chastisement, for the corruption they would not ceas…
+
+  hell-covers  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.41
+    Context:     …a fiery bed made, and piles of horrific hell-covers pressing down on top of them;…
+
+  hell-depths  (×2)
+    Suggestions: (no suggestions)
+    First seen:  14 Abraham, v.16
+    Context:     …16.  The hell-depths yawning unbeknownst just ahead of him;…
+
+  hell-fiends  (×1)
+    Suggestions: (no suggestions)
+    First seen:  37 The Ranks, v.65
+    Context:     …udding fruit as hideous as the heads of hell-fiends.…
+
+  hell-gasp  (×1)
+    Suggestions: (no suggestions)
+    First seen:  67 Sovereignty, v.7
+    Context:     …n they are flung into it, they hear its hell-gasp drawn furiously in, while it seethes at…
+
+  hell-inferno  (×4)
+    Suggestions: (no suggestions)
+    First seen:  54 The Moon, v.48
+    Context:     …ste the dire touch of the all-blighting hell-inferno.'…
+
+  hell-keeping  (×1)
+    Suggestions: (no suggestions)
+    First seen:  96 Cell-Masses Clinging, v.18
+    Context:     …18.  We shall summon the furious hell-keeping angels!…
+
+  hell-pain  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.42
+    Context:     …42.  In body-penetrating seething hell-pain and boiling water;…
+
+  hell-pit  (×2)
+    Suggestions: (no suggestions)
+    First seen:  17 The Night Journey, v.18
+    Context:     …then and worse, make the glowering hell-pit for him, roasting amidst it, blameful a…
+
+  hell-raging  (×2)
+    Suggestions: (no suggestions)
+    First seen:  38 Sad, v.56
+    Context:     …56.  The hell-raging abyss, roasting in it: And how evil a b…
+
+  hell-sore  (×1)
+    Suggestions: hellebore
+    First seen:  78 The Tiding, v.25
+    Context:     …25.  But only seething water and black hell-sore pus;…
+
+  hell-tree  (×2)
+    Suggestions: (no suggestions)
+    First seen:  17 The Night Journey, v.60
+    Context:     …or men—nor for aught but trial made the hell-tree accursed in the Quran, that remains und…
+
+  hell-trees  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.52
+    Context:     …52.  Unfailingly eat from horrific hell-trees of choking Zaqqum,…
+
+  hiding-place  (×2)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.57
+    Context:     …ge, or capacious caves, or the tightest hiding-place, they would have turned to it startling…
+
+  high-foaming  (×1)
+    Suggestions: (no suggestions)
+    First seen:  13 Thunder, v.17
+    Context:     …and the torrent borne high-foaming froth:…
+
+  high-handed  (×1)
+    Suggestions: highhanded
+    First seen:  28 The Story, v.76
+    Context:     …en gracious to you; Nor strive to wreak high-handed corruption across the earth: Verily All…
+
+  high-lapping  (×1)
+    Suggestions: (no suggestions)
+    First seen:  111 Tight-Wound Fiber, v.3
+    Context:     …oast in a horrendous blaze furious with high-lapping flames!…
+
+  high-mounting  (×1)
+    Suggestions: (no suggestions)
+    First seen:  54 The Moon, v.47
+    Context:     …tters of crimes are lost astray, and in high-mounting flames.…
+
+  high-piled  (×3)
+    Suggestions: hightailed
+    First seen:  55 The All-Merciful, v.54
+    Context:     …54.  Reclining ever at ease therein on high-piled soft love-beds whose even inner sheets …
+
+  high-placed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  81 The Final Enwrapping, v.20
+    Context:     …high-placed with Him of the Throne in inabrogable r…
+
+  hole-riddled  (×1)
+    Suggestions: (no suggestions)
+    First seen:  79 The Soul-Renders, v.11
+    Context:     …11.  'What, when we are hole-riddled bones moaning in the wind?'…
+
+  horizon-extremities  (×1)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.17
+    Context:     …17.  Lord of the two horizon-extremities of sunrise in summer and winter, and th…
+
+  horror-canopies  (×2)
+    Suggestions: (no suggestions)
+    First seen:  39 Successive Throngs, v.16
+    Context:     …16.  They shall have piles of horror-canopies of hellfire stoked high upon them,…
+
+  horror-fall  (×1)
+    Suggestions: (no suggestions)
+    First seen:  101 The Hammerer, v.9
+    Context:     …9.  His "motherly refuge" shall be the horror-fall through the hell abyss:…
+
+  Hudaybiya  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     … of the great outcomes of the treaty of Hudaybiya, and that it was a victory to be follow…
+
+  Hunayn  (×1)
+    Suggestions: hunan
+    First seen:  9 Repentance, v.25
+    Context:     …ny a field of battle, and on the day of Hunayn,…
+
+  idol-consecrated  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.103
+    Context:     …le offspring which if born a twin to an idol-consecrated male, should thereby spare the male ins…
+
+  idolators  (×16)
+    Suggestions: idolaters, isolators, idolator
+    First seen:  Front Matter
+    Context:     …id so many of the Jews, Christians, and idolators before them.…
+
+  Ill-assorted  (×1)
+    Suggestions: (no suggestions)
+    First seen:  21 The Prophets, v.5
+    Context:     …'Ill-assorted bundles of senseless dreams;…
+
+  ill-doers  (×1)
+    Suggestions: (no suggestions)
+    First seen:  42 Counsel, v.40
+    Context:     …t: So whoever pardons and makes up with ill-doers, his wage falls bounden on Allah:…
+
+  ill-doing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.155
+    Context:     …e thundrous quake seized them for their ill-doing,…
+
+  ill-gotten  (×3)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.2
+    Context:     …e your own wholesome wealth for what is ill-gotten,…
+
+  ill-luck  (×4)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.131
+    Context:     …Verily indeed their ill-luck was with Allah,…
+
+  ill-mannered  (×1)
+    Suggestions: (no suggestions)
+    First seen:  28 The Story, v.55
+    Context:     …'We seek not the ill-mannered and ignorant.'…
+
+  ill-manners  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.263
+    Context:     …hough giving nothing, and forgiving the ill-manners of those asking, are better than charit…
+
+  ill-meaning  (×1)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.16
+    Context:     …and His messenger and the believers any ill-meaning outsider as their intimate helper and c…
+
+  ill-meant  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.127
+    Context:     …any ill-meant neglect or aversion to her,…
+
+  ill-reckoning  (×1)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.69
+    Context:     …such people shall bear nothing of their ill-reckoning at all; But need only remind, that hapl…
+
+  ill-stroke  (×1)
+    Suggestions: (no suggestions)
+    First seen:  52 The Mount, v.30
+    Context:     …retched poet for whom we wait the final ill-stroke of fate.'…
+
+  ill-thoughts  (×2)
+    Suggestions: (no suggestions)
+    First seen:  114 Men, v.4
+    Context:     …cunning insinuator of ill-thoughts…
+
+  ill-usage  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.129
+    Context:     …ht, and fear Allah and keep from future ill-usage, verily was Allah ever all-forgiving, a…
+
+  ill-use  (×4)
+    Suggestions: illume
+    First seen:  Front Matter
+    Context:     …r for their undaunted patience with the ill-use of others and hardship in this world.
+-…
+
+  ill-willed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  33 The Leagued Forces, v.37
+    Context:     …llah was about to reveal, dreading what ill-willed people might say, while Allah is fitter…
+
+  ill-worship  (×1)
+    Suggestions: (no suggestions)
+    First seen:  36 Ya Sin, v.60
+    Context:     …, O sons of Adam, not to follow through ill-worship the Devil;…
+
+  Illiyyun  (×2)
+    Suggestions: (no suggestions)
+    First seen:  83 The Stinters, v.18
+    Context:     …Allah in every good shall be written in Illiyyun.…
+
+  inabrogable  (×1)
+    Suggestions: (no suggestions)
+    First seen:  81 The Final Enwrapping, v.20
+    Context:     …high-placed with Him of the Throne in inabrogable rank:…
+
+  inchastity  (×2)
+    Suggestions: unchastity
+    First seen:  2 The Cow, v.197
+    Context:     … to perform the pilgrimage, there is no inchastity, doing of wrong, or quarreling on the p…
+
+  Inviolabilities  (×1)
+    Suggestions: inviolability's
+    First seen:  2 The Cow, v.194
+    Context:     …Inviolabilities are one for the other;…
+
+  Iram  (×1)
+    Suggestions: imam, ira, aram, iraq, tram
+    First seen:  89 The Dawn, v.7
+    Context:     …7.  Iram, built all of great columns;…
+
+  iust  (×1)
+    Suggestions: lust, rust, bust, inst, dust
+    First seen:  6 Cattle, v.109
+    Context:     …iust as they would not believe in it in the …
+
+  jinnkind  (×2)
+    Suggestions: jinking
+    First seen:  17 The Night Journey, v.88
+    Context:     …88.  Say, 'Did all mankind and jinnkind conjoin together to bring forth the lik…
+
+  jpeg  (×2)
+    Suggestions: peg
+    First seen:  Front Matter
+    Context:     …![](_page_57_Picture_0.jpeg)…
+
+  Judiyy  (×1)
+    Suggestions: judi, nudity, judy, judi's, judith
+    First seen:  11 Hud, v.44
+    Context:     … was done; And the ark settled on Mount Judiyy;…
+
+  KAF  (×1)
+    Suggestions: kab, kan, kef, ka, raf
+    First seen:  19 Mary, v.1
+    Context:     … Allah Most Merciful and Compassionate: KAF HA YA 'AYN SĀD…
+
+  Korah  (×4)
+    Suggestions: horah, kotah, torah, koran
+    First seen:  28 The Story, v.76
+    Context:     …76.  Verily Korah was of the people of Moses, but exceede…
+
+  Lahab  (×2)
+    Suggestions: ahab
+    First seen:  Front Matter
+    Context:     …the most successful of mankind, for Abu Lahab was brother to the father of the Prophe…
+
+  laid-out  (×1)
+    Suggestions: (no suggestions)
+    First seen:  72 The Jinn, v.16
+    Context:     …they travelled straight on the one well laid-out path,…
+
+  leaning-cushions  (×1)
+    Suggestions: (no suggestions)
+    First seen:  88 The Whelming Doom, v.15
+    Context:     …15.  And fine leaning-cushions in endless row;…
+
+  leg-irons  (×1)
+    Suggestions: legions
+    First seen:  73 The Enwrapped, v.12
+    Context:     … Verily We have great immovably clamped leg-irons and a fiery blaze;…
+
+  life-giving  (×9)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.170
+    Context:     …and His life-giving word which He cast unto Mary,…
+
+  life-guiding  (×1)
+    Suggestions: (no suggestions)
+    First seen:  8 The Spoils, v.29
+    Context:     …He will bestow you a life-guiding decisive criterion, absolve you of your…
+
+  life-restoring  (×3)
+    Suggestions: (no suggestions)
+    First seen:  31 Luqman, v.34
+    Context:     …And He alone sends down life-restoring rain;…
+
+  life-reviving  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.57
+    Context:     …e winds bearing glad tidings before His life-reviving mercy; Until, when they lightly take up…
+
+  life-sustaining  (×1)
+    Suggestions: (no suggestions)
+    First seen:  72 The Jinn, v.16
+    Context:     …We had lavished on them life-sustaining water aplenty;…
+
+  light-giving  (×4)
+    Suggestions: (no suggestions)
+    First seen:  3 House Of &#X27;Imran, v.184
+    Context:     …and light-giving scripture.…
+
+  lightning-flash  (×1)
+    Suggestions: (no suggestions)
+    First seen:  30 The Byzantines, v.24
+    Context:     …He shows you the lightning-flash,…
+
+  lime-cased  (×1)
+    Suggestions: (no suggestions)
+    First seen:  22 The Pilgrimage, v.45
+    Context:     …ow many a well forsaken; And how many a lime-cased palace once great.…
+
+  limitlessly  (×3)
+    Suggestions: listlessly, limitless
+    First seen:  2 The Cow, v.32
+    Context:     …32.  They said, 'You are limitlessly exalted beyond all ken, we know naught …
+
+  Liplainly  (×1)
+    Suggestions: plainly
+    First seen:  6 Cattle, v.6
+    Context:     …6.  And this is the path of your Liplainly straight;…
+
+  long-clement  (×1)
+    Suggestions: (no suggestions)
+    First seen:  22 The Pilgrimage, v.59
+    Context:     …graciously long-clement.…
+
+  long-contrived  (×2)
+    Suggestions: (no suggestions)
+    First seen:  34 Sheba, v.33
+    Context:     …was your long-contrived wiles against us by night and day,…
+
+  long-forbearing  (×8)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.225
+    Context:     …Verily Allah is all-forgiving, long-forbearing.…
+
+  long-forgiving  (×1)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.6
+    Context:     …e heavens and earth; Verily He was ever long-forgiving, all-compassionate.'…
+
+  long-given  (×1)
+    Suggestions: (no suggestions)
+    First seen:  27 The Ants, v.1
+    Context:     …207. What would all their long-given enjoyment avail them?…
+
+  long-loved  (×1)
+    Suggestions: (no suggestions)
+    First seen:  80 He Frowned, v.34
+    Context:     …35-36. And mother and father; And his long-loved wife and very sons.…
+
+  long-trenched  (×1)
+    Suggestions: (no suggestions)
+    First seen:  85 Constellations, v.4
+    Context:     …4.  Slain be those of the long-trenched pit!…
+
+  longed-for  (×1)
+    Suggestions: (no suggestions)
+    First seen:  24 Light, v.43
+    Context:     … and in time piles them up, and you see longed-for rainwater coursing down from between th…
+
+  Lordlike  (×1)
+    Suggestions: corklike, lordlier, godlike, lordling, hornlike
+    First seen:  47 Muhammad, v.14
+    Context:     …he who is upon a supreme proof from his Lordlike him to whom the very vileness of his de…
+
+  lote  (×1)
+    Suggestions: tote, lode, late, loti, lota
+    First seen:  34 Sheba, v.16
+    Context:     … tamarisks of thorn, and a few wretched lote trees.…
+
+  lote-tree  (×2)
+    Suggestions: (no suggestions)
+    First seen:  53 The Stars, v.14
+    Context:     …14.  At the celestial lote-tree at the uttermost rim of mortal knowledg…
+
+  lote-trees  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.28
+    Context:     …28.  Amidst hosts of lote-trees removed of thorn;…
+
+  love-beds  (×2)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.54
+    Context:     …ever at ease therein on high-piled soft love-beds whose even inner sheets are of iridesce…
+
+  loving-kind  (×3)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.90
+    Context:     …ord is all-compassionate, ever tenderly loving-kind.'…
+
+  lovingness  (×1)
+    Suggestions: cloyingness
+    First seen:  19 Mary, v.13
+    Context:     …13.  And tender lovingness from Our very Self, and purity;…
+
+  lucklessly  (×1)
+    Suggestions: fecklessly, luckless, recklessly
+    First seen:  90 The City, v.19
+    Context:     …erses,they are those of the side of the lucklessly wretched left:…
+
+  lush-shaded  (×18)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …g great tidings of endless happiness in lush-shaded groves of paradise 'in a seat supremely…
+
+  lush-woven  (×1)
+    Suggestions: (no suggestions)
+    First seen:  88 The Whelming Doom, v.16
+    Context:     …16.  And exquisite lush-woven rugs spread everywhere.…
+
+  luxuriant-shaded  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.85
+    Context:     …ah rewards them for what they have said luxuriant-shaded groves of paradise under which rivers f…
+
+  lyingly  (×1)
+    Suggestions: tingly, lovingly, kingly, pryingly, jingly
+    First seen:  69 The Indisputable, v.44
+    Context:     …44.  Had he lyingly foisted upon Us…
+
+  mackets  (×1)
+    Suggestions: markets, packets, jackets, rackets
+    First seen:  2 The Cow, v.240
+    Context:     …The such if they the mackets beaute…
+
+  make-believe  (×10)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …s the clear alternative of the Truth to make-believe choices between dead ends. The clearnes…
+
+  malices  (×1)
+    Suggestions: calices, malice's, malines, malice
+    First seen:  47 Muhammad, v.29
+    Context:     … will never bring to light their hidden malices?…
+
+  Malik  (×1)
+    Suggestions: mali
+    First seen:  43 Embellishment, v.77
+    Context:     …77.  And they shall cry, 'O Malik: Let your Lord finish us off!'…
+
+  Marut  (×1)
+    Suggestions: mart, marat
+    First seen:  2 The Cow, v.102
+    Context:     …to the two angels at Babylon, Harut and Marut, while these would never teach a single…
+
+  Marwa  (×1)
+    Suggestions: marva, marla, maria, mara, marka
+    First seen:  2 The Cow, v.158
+    Context:     …158.  Verily Safa and Marwa are sites of Allah's worship. So whoeve…
+
+  Meccan  (×5)
+    Suggestions: deccan, meccas, mecca
+    First seen:  8 The Spoils, v.25
+    Context:     …downtrodden in the Meccan land,…
+
+  Meccans  (×1)
+    Suggestions: meccas, mecca's
+    First seen:  59 The Amassing, v.9
+    Context:     …na and in faith a good while before the Meccans came to them…
+
+  Medinan  (×2)
+    Suggestions: median, medina
+    First seen:  9 Repentance, v.99
+    Context:     …of the Meccan Emigrants and Medinan Helpers,…
+
+  messengerhood  (×2)
+    Suggestions: (no suggestions)
+    First seen:  26 Poets, v.13
+    Context:     …of messengerhood to Aaron as well.…
+
+  midmorning  (×1)
+    Suggestions: (no suggestions)
+    First seen:  79 The Soul-Renders, v.29
+    Context:     …and brought forth its resplendent midmorning sun;…
+
+  mis-followed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.115
+    Context:     …rs, We shall consign him to what he has mis-followed. then roast him in the glowering depths…
+
+  mis-worship  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.48
+    Context:     …that anything be associated with Him in mis-worship, but forgives anything short of that fo…
+
+  mis-worshipped  (×1)
+    Suggestions: (no suggestions)
+    First seen:  53 The Stars, v.49
+    Context:     …49.  And that He alone is Lord of the mis-worshipped star Sirius;…
+
+  mis-worshippers  (×1)
+    Suggestions: (no suggestions)
+    First seen:  42 Counsel, v.8
+    Context:     …And wrongdoing mis-worshippers have none to protect or help them.…
+
+  mis-worshipping  (×2)
+    Suggestions: (no suggestions)
+    First seen:  42 Counsel, v.22
+    Context:     …22.  You shall see mis-worshipping wrongdoers racked with fear at what the…
+
+  morningtide  (×3)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.5
+    Context:     … are read betimes to him to memorize at morningtide and the wane of day.'…
+
+  mowed-down  (×1)
+    Suggestions: (no suggestions)
+    First seen:  21 The Prophets, v.15
+    Context:     …ous plea for help, until We made them a mowed-down field,…
+
+  mown-down  (×1)
+    Suggestions: (no suggestions)
+    First seen:  10 Jonah, v.24
+    Context:     … it, by night or by day, and We make it mown-down stubble, as though it had stood not in …
+
+  neach  (×1)
+    Suggestions: reach, each, leach, teach, peach
+    First seen:  13 Thunder, v.2
+    Context:     …ed the sun and moon in meek compliance,\neach running to an appointed term;…
+
+  nenemies  (×1)
+    Suggestions: enemies
+    First seen:  6 Cattle, v.112
+    Context:     …have We raised up against every prophet\nenemies, fiends of men and jinn,…
+
+  nenter  (×1)
+    Suggestions: neuter, center, enter, neater, tenter
+    First seen:  4 Women, v.175
+    Context:     …He shall certainly forthwith\nenter them into a mighty due mercy from Him,…
+
+  nentirely  (×1)
+    Suggestions: entirely
+    First seen:  34 Sheba, v.18
+    Context:     …ourney therein by nights and days alike\nentirely safe.'…
+
+  neven  (×4)
+    Suggestions: keven, leven, seven, uneven, nevin
+    First seen:  2 The Cow, v.246
+    Context:     …He said, 'Or would you haply not fight,\neven were fighting bindingly prescribed upon…
+
+  never-ceasing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.62
+    Context:     …  And it is He who made night and day a never-ceasing succession, for whoever wants to rememb…
+
+  nevery  (×1)
+    Suggestions: revery, nevers, every, never
+    First seen:  24 Light, v.45
+    Context:     …45.  And Allah is who has created\nevery living creature out of one and the same…
+
+  neverything  (×1)
+    Suggestions: everything
+    First seen:  34 Sheba, v.20
+    Context:     …0.  Verily Satan made good against them\neverything he thought to do to them;…
+
+  nexcept  (×1)
+    Suggestions: except
+    First seen:  8 The Spoils, v.72
+    Context:     …you are bound to aid them,\nexcept against a people whom…
+
+  nexpertly  (×1)
+    Suggestions: inexpertly, expertly
+    First seen:  5 The Laden Table, v.4
+    Context:     …rey-catching hunting birds and animals,\nexpertly training them, teaching them of what Al…
+
+  nextol  (×1)
+    Suggestions: extol
+    First seen:  24 Light, v.41
+    Context:     …do all in the heavens and earth\nextol His incomparable glory,…
+
+  nextolling  (×1)
+    Suggestions: extolling
+    First seen:  39 Successive Throngs, v.75
+    Context:     …oted attendance ringed round the Throne\nextolling the limitless glory of their Lord in pr…
+
+  nextols  (×2)
+    Suggestions: extols
+    First seen:  62 The Friday Prayer, v.1
+    Context:     … in the heavens and everything on earth\nextols the limitless glory of Allah,…
+
+  nif  (×15)
+    Suggestions: nib, nil, nip, niff, if
+    First seen:  2 The Cow, v.23
+    Context:     …short of Allah,\nif you are so truthful.…
+
+  night-covers  (×1)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.5
+    Context:     …n they conceal themselves beneath their night-covers does He know what they keep secret and …
+
+  night-long  (×1)
+    Suggestions: nightlong
+    First seen:  37 The Ranks, v.137
+    Context:     …in the final morning cool of your night-long caravan marches,…
+
+  nimplacable  (×1)
+    Suggestions: implacable
+    First seen:  17 The Night Journey, v.5
+    Context:     …l raise up against you servants of Ours\nimplacable of might,…
+
+  nimploringly  (×1)
+    Suggestions: imploringly
+    First seen:  7 The Heights, v.205
+    Context:     …5.  And remember your Lord to yourself,\nimploringly and fearfully, not speaking quite aloud…
+
+  nin  (×31)
+    Suggestions: nib, in, pin, fin, yin
+    First seen:  2 The Cow, v.248
+    Context:     …f the Covenant shall come to you again,\nin which there is sublime peace from your …
+
+  nincomparable  (×1)
+    Suggestions: incomparable
+    First seen:  33 The Leagued Forces, v.35
+    Context:     …a mighty forgiveness and\nincomparable wage.…
+
+  nindulged  (×1)
+    Suggestions: indulged
+    First seen:  9 Repentance, v.68
+    Context:     …,\neven as those not so long before you\nindulged themselves in their lot;…
+
+  ninety-nine  (×1)
+    Suggestions: (no suggestions)
+    First seen:  38 Sad, v.23
+    Context:     …23.  'Verily this is my brother: he has ninety-nine sheep, and I have but one sheep, and he…
+
+  ninflicting  (×1)
+    Suggestions: inflicting
+    First seen:  14 Abraham, v.6
+    Context:     … delivered you from the men of Pharaoh,\ninflicting untiring chastisement on you,…
+
+  ninto  (×1)
+    Suggestions: into, ninth, pinto
+    First seen:  9 Repentance, v.109
+    Context:     …and it collapses with him\ninto the fire of the hell abyss?…
+
+  nis  (×16)
+    Suggestions: pis, nib, nisa, dis, n's
+    First seen:  2 The Cow, v.24
+    Context:     …then fear the fire whose fuel\nis men and stones:…
+
+  nmidst  (×1)
+    Suggestions: midst, amidst
+    First seen:  48 Victory, v.24
+    Context:     …s from them when you then forgave them,\nmidst their stronghold of Mecca itself,\neven…
+
+  non-inheriting  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.8
+    Context:     …tate division is attended by your other non-inheriting relatives, and orphans and the impoveri…
+
+  nothers  (×1)
+    Suggestions: pothers, mothers, noshers, others, bothers
+    First seen:  73 The Enwrapped, v.20
+    Context:     …here would be those of you who are ill,\nothers journeying across the earth seeking eag…
+
+  now-living  (×1)
+    Suggestions: nonliving
+    First seen:  19 Mary, v.25
+    Context:     … 'And sway towards you the trunk of the now-living palm tree, and each time it will shower…
+
+  nunafraid  (×1)
+    Suggestions: unafraid
+    First seen:  20 Taha, v.77
+    Context:     … them a dry pathway through the seabed,\nunafraid of being overtaken,…
+
+  nunawares  (×1)
+    Suggestions: unawares
+    First seen:  12 Joseph, v.107
+    Context:     …the Final Hour suddenly break upon them\nunawares?…
+
+  nuncompelled  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.240
+    Context:     …n and homes to live in for a whole year\nuncompelled to leave;…
+
+  nunder  (×1)
+    Suggestions: sunder, under, nuder
+    First seen:  20 Taha, v.39
+    Context:     …you might be wrought to full perfection\nunder My very eye.…
+
+  nunless  (×1)
+    Suggestions: runless, sunless, unless
+    First seen:  16 Bees, v.106
+    Context:     …just when he has believed—\nunless coerced, while his heart is…
+
+  nunmistakably  (×1)
+    Suggestions: unmistakably
+    First seen:  29 The Spider, v.39
+    Context:     …While verily had Moses brought them\nunmistakably clear proofs,…
+
+  nunsparing  (×1)
+    Suggestions: unsparing
+    First seen:  8 The Spoils, v.51
+    Context:     …\nunsparing of requital.…
+
+  nunswerving  (×2)
+    Suggestions: unswerving
+    First seen:  3 House Of &#X27;Imran, v.95
+    Context:     …ly follow this living faith of Abraham,\nunswerving in his devotion to the primal true fait…
+
+  nuntil  (×13)
+    Suggestions: until
+    First seen:  2 The Cow, v.55
+    Context:     …oses, never will we wholly believe you,\nuntil we see Allah with our own eyes.'…
+
+  nunto  (×1)
+    Suggestions: unto, junto
+    First seen:  28 The Story, v.79
+    Context:     …79.  Yet out he came\nunto his people in all his magnificence.…
+
+  nup  (×1)
+    Suggestions: nut, nip, nub, up, nap
+    First seen:  6 Cattle, v.148
+    Context:     …\nup to the instant…
+
+  nupon  (×3)
+    Suggestions: jupon, upon
+    First seen:  14 Abraham, v.27
+    Context:     …ah makes those who believe solidly firm\nupon lasting decisive words of faith\nin thi…
+
+  nupside  (×1)
+    Suggestions: upside
+    First seen:  11 Hud, v.82
+    Context:     …g high in the disobeying city and towns\nupside down beneath them;…
+
+  nust  (×1)
+    Suggestions: nut, lust, rust, nuts, bust
+    First seen:  4 Women, v.92
+    Context:     …nust fast two consecutive months:…
+
+  nutterly  (×1)
+    Suggestions: utterly
+    First seen:  7 The Heights, v.102
+    Context:     …And verily We found most of them\nutterly godless.…
+
+  offering-animals  (×1)
+    Suggestions: (no suggestions)
+    First seen:  48 Victory, v.25
+    Context:     …red Mosque, as well as the multitude of offering-animals stopped fast from reaching their proper…
+
+  Oft-forgiving  (×14)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.37
+    Context:     …Verily He is the Oft-forgiving, the All-compassionate.…
+
+  oft-pardoning  (×2)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.148
+    Context:     …forgive any wrong, truly Allah was ever oft-pardoning, absolute in power to do anything.…
+
+  oft-penitent  (×1)
+    Suggestions: (no suggestions)
+    First seen:  66 The Forswearing, v.5
+    Context:     …believing, humble in devotion, oft-penitent, ever-worshipping,…
+
+  oft-relenting  (×2)
+    Suggestions: (no suggestions)
+    First seen:  49 The Walled Rooms, v.11
+    Context:     …And fear Allah; Verily Allah is oft-relenting,…
+
+  Oft-repeated  (×1)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.87
+    Context:     …the seven tremendous Verses Oft-repeated,…
+
+  oft-repentant  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.222
+    Context:     …Verily Allah loves the oft-repentant, and loves those who remain pure from a…
+
+  once-familiar  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.48
+    Context:     …hom they recognize by their incinerated once-familiar features: 'All you amassed has availed …
+
+  Order-bearing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  79 The Soul-Renders, v.3
+    Context:     …3.  And by the Order-bearing Angels coursing swiftly down:…
+
+  other's  (×6)
+    Suggestions: mother's, otter's, ether's, pother's, others
+    First seen:  2 The Cow, v.84
+    Context:     …'You shall not spill each other's innocent blood,…
+
+  Ouran  (×1)
+    Suggestions: buran, oran, duran, quran, furan
+    First seen:  2 The Cow, v.185
+    Context:     …e month of Ramadan is that in which the Ouran was first sent down, a supreme comprehe…
+
+  out-pulsing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  86 The Nightcomer, v.6
+    Context:     …6.  He was created of out-pulsing worthless fluid;…
+
+  outflung  (×1)
+    Suggestions: outflank
+    First seen:  91 The Sun, v.6
+    Context:     …6.  And by the Earth, and That which outflung it far and wide;…
+
+  outpoured  (×5)
+    Suggestions: outpour, outroared, outsourced
+    First seen:  6 Cattle, v.145
+    Context:     …cept unslaughtered dead flesh, or blood outpoured,…
+
+  Outspreaders  (×1)
+    Suggestions: outspreads
+    First seen:  51 The Scattering Winds, v.48
+    Context:     …So how splendid the Outspreaders!…
+
+  palm-trunks  (×1)
+    Suggestions: (no suggestions)
+    First seen:  69 The Indisputable, v.7
+    Context:     …s down as if uprooted old rotted-hollow palm-trunks strewn.…
+
+  peril-fraught  (×2)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …ets forth the laws of divorce, with its peril-fraught bounds, and the need to heed them. Comm…
+
+  poll-tax  (×1)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.29
+    Context:     …given the Scripture, until they pay the poll-tax in place of armed duty out of hand.…
+
+  pourers  (×1)
+    Suggestions: pouters, tourers
+    First seen:  76 Man, v.16
+    Context:     …yet wondrously created of silver, their pourers ever replenishing them in perfect taste…
+
+  poverty-stricken  (×3)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.177
+    Context:     … cherished to kinsmen, orphans, and the poverty-stricken, and to destitute wayfarers, and those …
+
+  prayer-place  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.43
+    Context:     …nclean, unless just passing through the prayer-place, until you bathe.…
+
+  prey-catching  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.4
+    Context:     …and the game taken by prey-catching hunting birds and animals,\nexpertly tr…
+
+  pringer  (×1)
+    Suggestions: bringer, printer, ringer, wringer, springer
+    First seen:  2 The Cow, v.119
+    Context:     …pringer of glad tidings and tremendous warn…
+
+  prophethood  (×11)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …ll the source of all bounty, favor, and prophethood, and is…
+
+  pure-hearted  (×5)
+    Suggestions: purehearted
+    First seen:  3 House Of &#X27;Imran, v.52
+    Context:     …The pure-hearted apostles said:…
+
+  Qarnayn  (×3)
+    Suggestions: (no suggestions)
+    First seen:  18 The Cave, v.83
+    Context:     …83.  And they ask you of Dhul Qarnayn. Say, 'I shall recite to you of him…
+
+  rain-laden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.57
+    Context:     … Until, when they lightly take up heavy rain-laden clouds, We drive them to a land dead wi…
+
+  rain-verdant  (×1)
+    Suggestions: (no suggestions)
+    First seen:  30 The Byzantines, v.51
+    Context:     …r a blighting wind, and they seen their rain-verdant earth withered yellow, they had remaine…
+
+  re-chorusing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  38 Sad, v.19
+    Context:     …all in flock together: Each of the both re-chorusing to him his own magnifications again and…
+
+  re-sworn  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.108
+    Context:     …rned to the heirs of the deceased to be re-sworn after their own.…
+
+  record-book  (×1)
+    Suggestions: (no suggestions)
+    First seen:  17 The Night Journey, v.71
+    Context:     …So whoever is given his record-book in his right hand, those shall read the…
+
+  reed-pens  (×1)
+    Suggestions: (no suggestions)
+    First seen:  3 House Of &#X27;Imran, v.44
+    Context:     … with them when they cast their trimmed reed-pens as to which of them would take charge o…
+
+  REES  (×1)
+    Suggestions: reels, reek, reis, revs, reds
+    First seen:  16 Bees, v.64
+    Context:     …REES 16.65-16.72…
+
+  reined-back  (×1)
+    Suggestions: (no suggestions)
+    First seen:  36 Ya Sin, v.8
+    Context:     …so their heads are reined-back haughtily high, glimpsing little, like …
+
+  Remindance  (×45)
+    Suggestions: remittance, refinance
+    First seen:  Front Matter
+    Context:     …ith woe. And whoever turns away from My Remindance shall have a miserably deprived existen…
+
+  reposited  (×1)
+    Suggestions: deposited
+    First seen:  6 Cattle, v.98
+    Context:     … soul, to bide safely on earth, then be reposited in it.…
+
+  respited  (×6)
+    Suggestions: respite, respites, respired
+    First seen:  4 Women, v.77
+    Context:     …escribed fighting upon us; Had only You respited us a little longer.'…
+
+  respiting  (×1)
+    Suggestions: resiting, respiring
+    First seen:  14 Abraham, v.10
+    Context:     …and respiting you to a term…
+
+  respun  (×1)
+    Suggestions: rerun, resign, resewn, respond, reopen
+    First seen:  16 Bees, v.92
+    Context:     …ly strong, into a fluff of fibers to be respun,…
+
+  restoral  (×1)
+    Suggestions: gestural, restores, restorer, bestowal, restorable
+    First seen:  25 The One Criterion, v.47
+    Context:     …lull in oblivious peace, and made day a restoral to life.…
+
+  revelationis  (×1)
+    Suggestions: revelation's, revelationist, revelations
+    First seen:  14 Abraham, v.52
+    Context:     …52.  This revelationis a mighty edict to mankind:And that they…
+
+  rich-foliaged  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.29
+    Context:     …29.  And rich-foliaged trees with fruit tiered from top to bot…
+
+  rich-shaded  (×1)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.64
+    Context:     …64.  Matching in rich-shaded foliage of deepest green;…
+
+  richly-worked  (×1)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.76
+    Context:     …on broad richly-worked light coverlets of green and exquisite …
+
+  riding-camel  (×1)
+    Suggestions: (no suggestions)
+    First seen:  59 The Amassing, v.6
+    Context:     …None of you sped any horse or riding-camel to gain;…
+
+  rightly-guided  (×1)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.78
+    Context:     …Is there not one rightly-guided man…
+
+  rivered  (×1)
+    Suggestions: riveted, revered, riverbed
+    First seen:  42 Counsel, v.22
+    Context:     …k righteous deeds shall be in far-flung rivered gardens of the choicest groves of parad…
+
+  rotted-hollow  (×1)
+    Suggestions: (no suggestions)
+    First seen:  69 The Indisputable, v.7
+    Context:     … flung lifeless down as if uprooted old rotted-hollow palm-trunks strewn.…
+
+  Rousers  (×1)
+    Suggestions: grousers, rouses, roulers, trousers, mousers
+    First seen:  37 The Ranks, v.2
+    Context:     …2.  Then even by the Rousers fiercely impelling:…
+
+  Sabaeans  (×3)
+    Suggestions: sabean, sabayons
+    First seen:  2 The Cow, v.62
+    Context:     …and those of Jewry, the Christians, the Sabaeans:…
+
+  sacred-environed  (×2)
+    Suggestions: (no suggestions)
+    First seen:  90 The City, v.1
+    Context:     …ate: No, I need not even swear: By this sacred-environed City!…
+
+  sacredly-protected  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …iliarly fond of going together on their sacredly-protected trade caravans, and saved them from dre…
+
+  sacrifice-camels  (×1)
+    Suggestions: (no suggestions)
+    First seen:  108 Abundance, v.2
+    Context:     … the prayer to your Lord, and slaughter sacrifice-camels to feed others in charity:…
+
+  saddle-bands  (×1)
+    Suggestions: (no suggestions)
+    First seen:  57 Iron, v.28
+    Context:     …ll give you two wages, great protective saddle-bands of His mercy so mightily redoubled that…
+
+  Safa  (×1)
+    Suggestions: sara, sofa, saff, saga, saba
+    First seen:  2 The Cow, v.158
+    Context:     …158.  Verily Safa and Marwa are sites of Allah's worship.…
+
+  safe-conduct  (×1)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.6
+    Context:     … idolater after the ceasefire ends take safe-conduct of you,…
+
+  Salsabil  (×1)
+    Suggestions: (no suggestions)
+    First seen:  76 Man, v.18
+    Context:     … An all-satisfying spring therein named Salsabil.…
+
+  salt-water  (×1)
+    Suggestions: saltwater
+    First seen:  56 The Inevitable, v.70
+    Context:     … We will, We had made it burning bitter salt-water, so why do you show no thanks?…
+
+  sand-dunes  (×1)
+    Suggestions: (no suggestions)
+    First seen:  73 The Enwrapped, v.14
+    Context:     …g pieces; And the mountains be shifting sand-dunes giving way.…
+
+  scepter-staff  (×1)
+    Suggestions: (no suggestions)
+    First seen:  34 Sheba, v.14
+    Context:     …but termites that ate through his scepter-staff;…
+
+  self-blaming  (×2)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …ves glad tidings to the great Soul ever self-blaming which is the only soul that will benefi…
+
+  self-defraudment  (×1)
+    Suggestions: (no suggestions)
+    First seen:  64 Defraudment, v.9
+    Context:     …f Gathering: That is the day of massive self-defraudment, when all shall see just how short they…
+
+  self-respecting  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.273
+    Context:     …them free of need. because they are too self-respecting to ask; You can only tell them by their…
+
+  servanthood  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …the divine message, and in sincerity of servanthood. Warns unbelievers who turn others asid…
+
+  serving-man  (×1)
+    Suggestions: (no suggestions)
+    First seen:  12 Joseph, v.45
+    Context:     …45.  And the serving-man who was saved of the two, and finally m…
+
+  serving-men  (×2)
+    Suggestions: (no suggestions)
+    First seen:  12 Joseph, v.36
+    Context:     …36.  And two serving-men entered the prison with him. One said, …
+
+  serving-platters  (×2)
+    Suggestions: (no suggestions)
+    First seen:  34 Sheba, v.13
+    Context:     …ngs, and residences; abundant statuary; serving-platters great as watering-troughs; and great co…
+
+  seven-tiered  (×1)
+    Suggestions: (no suggestions)
+    First seen:  65 Divorce, v.12
+    Context:     …12.  Allah it is who created the seven-tiered heavens and created of the earth the li…
+
+  seventh-born  (×1)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.103
+    Context:     …Nor that any sheep's or goats' seventh-born female offspring which if born a twin t…
+
+  shade-giving  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.57
+    Context:     …57.  And We spread over you cool shade-giving cloud,…
+
+  she-camel  (×9)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.103
+    Context:     …llah has never at all provided that any she-camel have its ears cloven to consecrate it f…
+
+  sheep-fleece  (×1)
+    Suggestions: (no suggestions)
+    First seen:  16 Bees, v.80
+    Context:     …from their sheep-fleece, camel-hair, and goat-wool furnishings …
+
+  short-lived  (×2)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.155
+    Context:     …in this short-lived world tremendous good, and in the next:…
+
+  shricking  (×1)
+    Suggestions: shrinking, shrieking
+    First seen:  69 The Indisputable, v.6
+    Context:     …nd as for 'Ad, they were destroyed by a shricking fatal wind of deadly cold unstoppable i…
+
+  Shu'avb  (×1)
+    Suggestions: shuayb, shu'ara
+    First seen:  7 The Heights, v.92
+    Context:     …o long therein. Those who cried lies to Shu'avb. they were the ones who were ruined.…
+
+  Shu'ayb  (×9)
+    Suggestions: shuayb
+    First seen:  7 The Heights, v.85
+    Context:     …We sent their brother Shu'ayb.…
+
+  Sijjin  (×2)
+    Suggestions: siskin
+    First seen:  83 The Stinters, v.7
+    Context:     …he godlessly wicked shall be written in Sijjin.…
+
+  silken-smooth  (×1)
+    Suggestions: (no suggestions)
+    First seen:  88 The Whelming Doom, v.8
+    Context:     ….  A great many faces that day shall be silken-smooth serene in bliss;…
+
+  similitudes  (×12)
+    Suggestions: similitude's, similitude
+    First seen:  Front Matter
+    Context:     …n that has come with this truth, struck similitudes for mankind, and brought unmistakable p…
+
+  Sky-ceiling  (×1)
+    Suggestions: (no suggestions)
+    First seen:  52 The Mount, v.5
+    Context:     …5.  And by the Sky-ceiling raised aloft high,…
+
+  sky-ladder  (×1)
+    Suggestions: (no suggestions)
+    First seen:  52 The Mount, v.38
+    Context:     …38.  Or have they a sky-ladder on which they listen in on the angels t…
+
+  sky-shards  (×1)
+    Suggestions: (no suggestions)
+    First seen:  52 The Mount, v.44
+    Context:     …44.  And did they see multitudes of sky-shards raining awfully down, they would say, '…
+
+  slain's  (×1)
+    Suggestions: swain's, spain's, plain's, stain's
+    First seen:  4 Women, v.92
+    Context:     …n. and an indemnity be submitted to the slain's kin. unless they forgo it out of charit…
+
+  slavehood  (×2)
+    Suggestions: statehood
+    First seen:  Front Matter
+    Context:     …titled to total devotion to Him in pure slavehood that turns to no one else for help. All…
+
+  So-and-so  (×2)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.28
+    Context:     …Had only I never taken So-and-so as intimate friend! 29. 'Verily, he led…
+
+  so-called  (×1)
+    Suggestions: (no suggestions)
+    First seen:  48 Victory, v.28
+    Context:     …to make it prevail over all so-called "religion" entirely,…
+
+  sorceries  (×1)
+    Suggestions: orreries, sorcerers, sorcery's, sorceress, surgeries
+    First seen:  28 The Story, v.48
+    Context:     …d that it attested you? They said: 'Two sorceries concocted to confirm each other';…
+
+  sorcerous  (×1)
+    Suggestions: sorcery's, sorceress, sorcerers
+    First seen:  113 Daybreak, v.4
+    Context:     …on sorcerous knots:…
+
+  soul-damning  (×1)
+    Suggestions: (no suggestions)
+    First seen:  37 The Ranks, v.63
+    Context:     …63.  Truly have We made faith in it a soul-damning trial for idolatrous wrongdoers.…
+
+  soul-rending  (×1)
+    Suggestions: (no suggestions)
+    First seen:  40 Forgiver, v.32
+    Context:     …erily I fear for you the Day of trading soul-rending Cries:…
+
+  soul-reviving  (×1)
+    Suggestions: (no suggestions)
+    First seen:  58 She Who Argues, v.21
+    Context:     …and aided them with a lofty soul-reviving light from Himself;…
+
+  spell-struck  (×2)
+    Suggestions: (no suggestions)
+    First seen:  26 Poets, v.153
+    Context:     …spell-struck mad!…
+
+  spittle-mist  (×1)
+    Suggestions: (no suggestions)
+    First seen:  113 Daybreak, v.4
+    Context:     …of wicked souls who blow spittle-mist…
+
+  spouseless  (×1)
+    Suggestions: houseless
+    First seen:  24 Light, v.32
+    Context:     …32.  And help the spouseless of you marry, and the righteous of your…
+
+  sthemselves  (×1)
+    Suggestions: themselves
+    First seen:  36 Ya Sin, v.75
+    Context:     …75.  These can not help them, sthemselves shall be a host in legion behi…
+
+  stone-blind  (×1)
+    Suggestions: (no suggestions)
+    First seen:  27 The Ants, v.66
+    Context:     …Rather to it they are stone-blind.…
+
+  stone-deaf  (×3)
+    Suggestions: (no suggestions)
+    First seen:  10 Jonah, v.42
+    Context:     …Can you make the stone-deaf to hear,…
+
+  stone-deafness  (×6)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.25
+    Context:     …mprehend it, and in their ears a vacant stone-deafness, and did they see every sign, they woul…
+
+  storm-clouds  (×1)
+    Suggestions: (no suggestions)
+    First seen:  31 Luqman, v.32
+    Context:     …fter wave break over them like canopied storm-clouds, they implore Allah, making their relig…
+
+  storm-peril  (×1)
+    Suggestions: (no suggestions)
+    First seen:  37 The Ranks, v.141
+    Context:     …141.  So in storm-peril he drew lots,…
+
+  stout-stalked  (×1)
+    Suggestions: (no suggestions)
+    First seen:  37 The Ranks, v.146
+    Context:     …146.  And made grow over him a stout-stalked plant of gourds.…
+
+  street-clothes  (×1)
+    Suggestions: (no suggestions)
+    First seen:  24 Light, v.60
+    Context:     …for putting aside their outermost street-clothes before men,…
+
+  strong-built  (×1)
+    Suggestions: (no suggestions)
+    First seen:  78 The Tiding, v.12
+    Context:     …12.  And raised loftily above you seven strong-built firmaments;…
+
+  Suwa  (×1)
+    Suggestions: sura, susa, shwa, suva
+    First seen:  71 Noah, v.23
+    Context:     …ur very gods, by no means leave Wadd or Suwa' or Yaghuth, or even Ya'uq and Nasr.…
+
+  swift-coursing  (×2)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.24
+    Context:     …24.  And His are the swift-coursing ships on the sea built loftily as tower…
+
+  swift-passing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  3 House Of &#X27;Imran, v.153
+    Context:     …So Allah rewarded you with a swift-passing sorrow\nin the wake of the first sorrow…
+
+  sword-swinging  (×1)
+    Suggestions: (no suggestions)
+    First seen:  8 The Spoils, v.12
+    Context:     …and smite of them every last sword-swinging fingertip.…
+
+  Tabaraka  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …- 67. Sovereignty (al-Mulk/Tabaraka) 562
+- 68. The Pen (al-Qalam) 564
+- 69.…
+
+  Tasnim  (×1)
+    Suggestions: tannin, tannic, tarim, tahrim, passim
+    First seen:  83 The Stinters, v.27
+    Context:     …7.  And lightened in mixture with lofty Tasnim:…
+
+  Tastel  (×1)
+    Suggestions: pastel, taster, tassel, taste, tastes
+    First seen:  44 Smoke, v.49
+    Context:     …49.  'Tastel You indeed are the powerful and noble.'…
+
+  THECOW  (×1)
+    Suggestions: the cow
+    First seen:  2 The Cow, v.145
+    Context:     …2.146-2.153 THECOW…
+
+  there-between  (×1)
+    Suggestions: (no suggestions)
+    First seen:  28 The Story, v.45
+    Context:     …45.  But rather We raised up there-between many generations;…
+
+  thirst-crazed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.55
+    Context:     …55.  Pouring it down like thirst-crazed camels drinking to death;…
+
+  thornbranch-strewing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  111 Tight-Wound Fiber, v.4
+    Context:     …4.  And his woman, the sordid, thornbranch-strewing by night, "wood carrier."…
+
+  thorough-dyed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  70 The Ascending Pathways, v.8
+    Context:     …And the mountains as wool thorough-dyed many colors till soft as fluff.…
+
+  thunderblast  (×4)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.55
+    Context:     …And the thunderblast seized you…
+
+  thunderblasts  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.19
+    Context:     …r fingers into their very ears from the thunderblasts in fear of death,…
+
+  thundrous  (×8)
+    Suggestions: thunderous
+    First seen:  7 The Heights, v.78
+    Context:     …78.  So the thundrous quake seized them;…
+
+  time-honored  (×1)
+    Suggestions: (no suggestions)
+    First seen:  12 Joseph, v.38
+    Context:     …'And I have wholeheartedly followed the time-honored faith of my fathers, Abraham, Isaac, an…
+
+  time-shattered  (×1)
+    Suggestions: (no suggestions)
+    First seen:  51 The Scattering Winds, v.42
+    Context:     … a thing it came upon, but made it like time-shattered bits decayed.…
+
+  torrent-borne  (×1)
+    Suggestions: (no suggestions)
+    First seen:  23 Believers, v.41
+    Context:     …And We made them a torrent-borne wrack of weeds cast up and dried:…
+
+  treasure-stores  (×1)
+    Suggestions: (no suggestions)
+    First seen:  15 Al-Hijr, v.21
+    Context:     …re is nothing save that with Us are its treasure-stores;…
+
+  trouble-scarred  (×1)
+    Suggestions: (no suggestions)
+    First seen:  84 The Splitting Asunder, v.6
+    Context:     …Verily you are toiling your trouble-scarred way to your Lord, so inevitably shall m…
+
+  Tubba  (×1)
+    Suggestions: tuba, bubba, tubby
+    First seen:  44 Smoke, v.37
+    Context:     …or the people led by Tubba', or anyone before them? We laid them u…
+
+  Tubba'a's  (×1)
+    Suggestions: (no suggestions)
+    First seen:  50 Qaf, v.14
+    Context:     …the dwellers of the thick woodland, and Tubba'a's faithless people:Each cried lies to the…
+
+  Tuwa  (×2)
+    Suggestions: tufa, tuna, tula, tuba, twa
+    First seen:  20 Taha, v.12
+    Context:     …Verily you are in the sacred valley Tuwa.…
+
+  two-thirds  (×3)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.11
+    Context:     …they inherit two-thirds of what the deceased leaves;…
+
+  unbelied  (×1)
+    Suggestions: unbelted, unbelief
+    First seen:  11 Hud, v.65
+    Context:     …unbelied.'…
+
+  uncloven  (×1)
+    Suggestions: unwoven, cloven, unclose, unclosed, unproven
+    First seen:  6 Cattle, v.146
+    Context:     …We forbade every beast with uncloven hoof, claws or talons, or webbed foot; …
+
+  Undeflowered  (×2)
+    Suggestions: underpowered, deflowered
+    First seen:  55 The All-Merciful, v.56
+    Context:     …Undeflowered ever before them by man or jinn;…
+
+  undelayed  (×1)
+    Suggestions: delayed, underaged, underplayed, unplayed, undulated
+    First seen:  38 Sad, v.15
+    Context:     …t nothing but a single devastating Cry, undelayed by so much as an instant's pause when m…
+
+  undevoured  (×1)
+    Suggestions: devoured
+    First seen:  17 The Night Journey, v.60
+    Context:     …ree accursed in the Quran, that remains undevoured by its fire:…
+
+  undyingly  (×1)
+    Suggestions: undying, envyingly
+    First seen:  Front Matter
+    Context:     …e recompense of him who believes and is undyingly grateful, and him who returns despite t…
+
+  unfaith  (×1)
+    Suggestions: unfits, faith, unfit, unfair, unearth
+    First seen:  4 Women, v.143
+    Context:     …143.  Wavering between faith and unfaith: Belonging neither to these who believe…
+
+  unheard-of  (×18)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.30
+    Context:     …We shall unfailingly roast in an unheard-of fire;…
+
+  uninvoked  (×1)
+    Suggestions: unrevoked, invoked, uninvolved, uninvited
+    First seen:  6 Cattle, v.121
+    Context:     …at the Name of Allah has been purposely uninvoked upon at death:…
+
+  unlived-in  (×1)
+    Suggestions: (no suggestions)
+    First seen:  24 Light, v.29
+    Context:     …29.  You bear no blame for entering unlived-in quarters in which you find advantage fo…
+
+  unmated  (×1)
+    Suggestions: unrated, undated, unbated
+    First seen:  2 The Cow, v.68
+    Context:     …her past its years, nor tender in youth unmated, but between that; So do as you are bid…
+
+  unpreceded  (×1)
+    Suggestions: preceded
+    First seen:  Front Matter
+    Context:     …advantage with sudden fatal destruction unpreceded by any respite. The contents of his gra…
+
+  unrepelled  (×2)
+    Suggestions: unrepealed
+    First seen:  6 Cattle, v.146
+    Context:     …and His bale is unrepelled…
+
+  unrespited  (×1)
+    Suggestions: unrequited
+    First seen:  43 Embellishment, v.75
+    Context:     …75.  Its fury unrespited from them, while they are speechless in…
+
+  unreturning  (×1)
+    Suggestions: returning
+    First seen:  14 Abraham, v.43
+    Context:     …raised staring ahead, their craven gaze unreturning to themselves to even blink, and hearts…
+
+  unslaughtered  (×4)
+    Suggestions: slaughtered
+    First seen:  2 The Cow, v.173
+    Context:     …173.  He has only made unlawful to you unslaughtered dead flesh, blood, the flesh of swine, …
+
+  unspeaking  (×1)
+    Suggestions: unsparing, nonspeaking, speaking, unsealing, bespeaking
+    First seen:  78 The Tiding, v.38
+    Context:     …rit and the angels shall stand in ranks unspeaking, save him the All-merciful gives leave …
+
+  unspending  (×1)
+    Suggestions: upending, unending, outspending, suspending, spending
+    First seen:  70 The Ascending Pathways, v.21
+    Context:     …nd when the slightest good touches him, unspending out of greed;…
+
+  unstinted  (×1)
+    Suggestions: unpainted, untainted, unprinted, unsifted, stinted
+    First seen:  11 Hud, v.108
+    Context:     …And We shall repay them their deserts unstinted.…
+
+  unthreatened  (×1)
+    Suggestions: threatened
+    First seen:  2 The Cow, v.196
+    Context:     …So when you are again able to proceed unthreatened,…
+
+  unthwarted  (×1)
+    Suggestions: thwarted, uncharted
+    First seen:  Front Matter
+    Context:     … to outlast adversity and walk the path unthwarted. Warns those of influence and wealth wh…
+
+  untrellised  (×1)
+    Suggestions: trellised
+    First seen:  6 Cattle, v.141
+    Context:     …ighty fruit-laden arbors, trellised and untrellised, date palms and crops, each differing i…
+
+  unyieldingly  (×1)
+    Suggestions: unyielding
+    First seen:  Front Matter
+    Context:     …Teaches Muslims to hold unyieldingly fast to the indomitable might of Allah …
+
+  upborne  (×1)
+    Suggestions: osborne, unborn, borne
+    First seen:  69 The Indisputable, v.14
+    Context:     …14.  And the earth and mountains are upborne and pounded down level in one awesome b…
+
+  Uzayr  (×1)
+    Suggestions: tzar, ayr, czar
+    First seen:  9 Repentance, v.30
+    Context:     …'Uzayr is the son of God,' and Christians path…
+
+  Uzza  (×1)
+    Suggestions: huzza
+    First seen:  53 The Stars, v.19
+    Context:     … have considered the goddesses Lat and 'Uzza?…
+
+  vanguish  (×1)
+    Suggestions: vanquish, anguish, languish
+    First seen:  4 Women, v.141
+    Context:     …shall never give unbelievers any way to vanguish true believers.…
+
+  vanguished  (×1)
+    Suggestions: anguished, languished, vanquished
+    First seen:  3 House Of &#X27;Imran, v.12
+    Context:     …ho disbelieve: 'You shall be inevitably vanguished and driven in mass to the hell abyss, a…
+
+  vaprous  (×1)
+    Suggestions: vaporous
+    First seen:  41 Expounded, v.11
+    Context:     …t to the sky before, when it was a dark vaprous dust, and said to it and to earth:…
+
+  vou  (×1)
+    Suggestions: voe, fou, sou, you, dou
+    First seen:  9 Repentance, v.119
+    Context:     …119.  O vou who believe, fear Allah and be with tho…
+
+  Wadd  (×1)
+    Suggestions: wad, waded, wand, wald, wads
+    First seen:  71 Noah, v.23
+    Context:     …leave your very gods, by no means leave Wadd or Suwa' or Yaghuth, or even Ya'uq and …
+
+  waff  (×1)
+    Suggestions: raff, faff, daff, waft, saff
+    First seen:  21 The Prophets, v.46
+    Context:     …46.  And should the slightest waff touch them of your Lord's chastisement,…
+
+  war-fury  (×2)
+    Suggestions: (no suggestions)
+    First seen:  16 Bees, v.81
+    Context:     …that protects you from the war-fury of one another.…
+
+  warners  (×6)
+    Suggestions: garners, warner's, warmers, warner, darners
+    First seen:  6 Cattle, v.48
+    Context:     …but as bearers of glad tidings and warners:…
+
+  washed-out  (×1)
+    Suggestions: (no suggestions)
+    First seen:  9 Repentance, v.109
+    Context:     …on the edge of a bank washed-out from beneath…
+
+  water-drawer  (×1)
+    Suggestions: (no suggestions)
+    First seen:  12 Joseph, v.19
+    Context:     …of merchants came, and sent ahead their water-drawer, and he let down his pail.…
+
+  water-laden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  56 The Inevitable, v.69
+    Context:     … it you who send it down from the swift water-laden clouds, or We who invariably send it do…
+
+  water-pail  (×2)
+    Suggestions: (no suggestions)
+    First seen:  51 The Scattering Winds, v.59
+    Context:     …place their worship have their brimming water-pail of punishment coming, like the full wat…
+
+  water-slaked  (×1)
+    Suggestions: (no suggestions)
+    First seen:  88 The Whelming Doom, v.17
+    Context:     …17.  So do these not even look at the water-slaked camels all together, how they have been…
+
+  watering-troughs  (×1)
+    Suggestions: (no suggestions)
+    First seen:  34 Sheba, v.13
+    Context:     …ant statuary; serving-platters great as watering-troughs; and great cooking cauldrons immovably …
+
+  wedlock-born  (×1)
+    Suggestions: (no suggestions)
+    First seen:  37 The Ranks, v.158
+    Context:     … up between Him and the pathetic jinn a wedlock-born descent of the angels:…
+
+  well-aware  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.135
+    Context:     …Truly was Allah ever well-aware of all you do.…
+
+  well-defended  (×1)
+    Suggestions: (no suggestions)
+    First seen:  34 Sheba, v.13
+    Context:     …They would make him aught he wished, of well-defended high citadels, sanctums, buildings, and…
+
+  well-deserved  (×2)
+    Suggestions: (no suggestions)
+    First seen:  19 Mary, v.50
+    Context:     …ouchsafed them of Our mercy, and We put well-deserved praise for them on every tongue, exalte…
+
+  well-guided  (×1)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.87
+    Context:     …w truly indeed are you the clement, the well-guided!' 88. He said, 'My people, mind you:…
+
+  well-hearing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  11 Hud, v.24
+    Context:     …and the clear-sighted and well-hearing:…
+
+  well-knowing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  48 Victory, v.26
+    Context:     …ose it truly befits; And Allah was ever well-knowing of all things.…
+
+  well-known  (×1)
+    Suggestions: (no suggestions)
+    First seen:  2 The Cow, v.197
+    Context:     … The time to enter pilgrimage is months well-known: So whoever consecrates himself in them…
+
+  well-nigh  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.150
+    Context:     …erily the people defied my weakness and well-nigh slew me;…
+
+  well-off  (×2)
+    Suggestions: selloff
+    First seen:  2 The Cow, v.280
+    Context:     …grinding poverty, give him respite till well-off, though to forgive the debt in charity …
+
+  well-pleased  (×11)
+    Suggestions: (no suggestions)
+    First seen:  5 The Laden Table, v.119
+    Context:     …Allah well-pleased with them and they with Him:…
+
+  well-pleasing  (×4)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …is to win the divine forgiveness and be well-pleasing to Allah forever.…
+
+  well-polished  (×1)
+    Suggestions: (no suggestions)
+    First seen:  25 The One Criterion, v.33
+    Context:     …they bring you no far-fetched objection well-polished, save We vouchsafe you the complete Tru…
+
+  well-protected  (×1)
+    Suggestions: (no suggestions)
+    First seen:  21 The Prophets, v.32
+    Context:     …32.  And We made the sky a well-protected roof, yet from its wondrous signs are t…
+
+  well-provided  (×1)
+    Suggestions: (no suggestions)
+    First seen:  23 Believers, v.50
+    Context:     …And We gave them refuge in a well-provided height to abide on, ample with flowing …
+
+  well-satisfied  (×1)
+    Suggestions: (no suggestions)
+    First seen:  33 The Leagued Forces, v.51
+    Context:     …n them, and for them all together to be well-satisfied with what you have brought them; And Al…
+
+  well-smoothed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  78 The Tiding, v.6
+    Context:     …6.  Have We not made the earth a well-smoothed bed;…
+
+  well-spring  (×1)
+    Suggestions: wellspring
+    First seen:  55 The All-Merciful, v.50
+    Context:     …50.  In each grove a purest well-spring lavishly flowing;…
+
+  well-sufficing  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …uran's verses, and in the versatile and well-sufficing Sacred Law which Muslims were given aft…
+
+  well-trodden  (×1)
+    Suggestions: (no suggestions)
+    First seen:  46 The Dunes, v.30
+    Context:     …and to a well-trodden and exalted straight way.…
+
+  wet-nursed  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.23
+    Context:     …and any girls they wet-nursed who thus became your sisters;…
+
+  whencever  (×1)
+    Suggestions: whenever
+    First seen:  2 The Cow, v.222
+    Context:     …so have unto your tillage from whencever you wish.…
+
+  white-cased  (×1)
+    Suggestions: (no suggestions)
+    First seen:  4 Women, v.78
+    Context:     …e you, were you in towering impregnable white-cased citadels.…
+
+  white-haired  (×1)
+    Suggestions: (no suggestions)
+    First seen:  73 The Enwrapped, v.17
+    Context:     …that shall turn the very infant white-haired with age?…
+
+  whoever's  (×7)
+    Suggestions: whopper's, whooper's, hoover's, wheeler's, whoever
+    First seen:  4 Women, v.38
+    Context:     …And whoever's ever-shadowing companion is the Devil, …
+
+  wide-flung  (×3)
+    Suggestions: (no suggestions)
+    First seen:  6 Cattle, v.132
+    Context:     …2.  And every soul shall have countless wide-flung degrees of triumph or loss for what the…
+
+  wide-pitched  (×1)
+    Suggestions: (no suggestions)
+    First seen:  55 The All-Merciful, v.72
+    Context:     …white of skin devotedly reserved within wide-pitched pearl pavilions.…
+
+  willfully-evil  (×1)
+    Suggestions: (no suggestions)
+    First seen:  96 Cell-Masses Clinging, v.16
+    Context:     …16.  A hideous, lying, willfully-evil brow;…
+
+  wind-borne  (×1)
+    Suggestions: (no suggestions)
+    First seen:  27 The Ants, v.88
+    Context:     …, while they are as swift in passage as wind-borne clouds:…
+
+  wine-goblet  (×1)
+    Suggestions: (no suggestions)
+    First seen:  76 Man, v.5
+    Context:     …orks of good shall drink forever from a wine-goblet lightened in mixture by clear white spr…
+
+  wine-goblets  (×2)
+    Suggestions: (no suggestions)
+    First seen:  76 Man, v.17
+    Context:     …17.  They are given drink therein with wine-goblets, lightened in blend with delicious esse…
+
+  wise-destined  (×1)
+    Suggestions: (no suggestions)
+    First seen:  44 Smoke, v.4
+    Context:     …4.  In it every wise-destined matter for the year to come is detailed…
+
+  wood-fetcher's  (×1)
+    Suggestions: (no suggestions)
+    First seen:  111 Tight-Wound Fiber, v.5
+    Context:     …hed on her fair throat shall be a rough wood-fetcher's rope of tight-wound fiber.…
+
+  worm-rotten  (×1)
+    Suggestions: (no suggestions)
+    First seen:  63 The Hypocrites, v.4
+    Context:     …h of fair-seeming great planks of wood, worm-rotten inside, left sitting for useless agains…
+
+  xxxiv  (×1)
+    Suggestions: (no suggestions)
+    First seen:  Front Matter
+    Context:     …The Quran ix
+Themes of Suras xxxiv
+The Quran Beheld…
+
+  Yaghuth  (×1)
+    Suggestions: (no suggestions)
+    First seen:  71 Noah, v.23
+    Context:     …ods, by no means leave Wadd or Suwa' or Yaghuth, or even Ya'uq and Nasr.…
+
+  Yathrib  (×1)
+    Suggestions: (no suggestions)
+    First seen:  33 The Leagued Forces, v.13
+    Context:     …'O men of Yathrib, you can make no stand here, so go back…
+
+  yerily  (×1)
+    Suggestions: eerily, verily
+    First seen:  9 Repentance, v.33
+    Context:     …yerily a great many rabbis and monks…
+
+  ying  (×1)
+    Suggestions: zing, ding, king, tying, dying
+    First seen:  28 The Story, v.4
+    Context:     …ying their sons and sparing their women Veri…
+
+  youunless  (×1)
+    Suggestions: (no suggestions)
+    First seen:  7 The Heights, v.88
+    Context:     …u'ayb, and those who believe along with youunless you again embrace our faith.' He said, …
+
+  Zaggum  (×1)
+    Suggestions: targum, magnum
+    First seen:  37 The Ranks, v.62
+    Context:     …spitality shown, or the choking Tree of Zaggum?…
+
+  Zaqqum  (×2)
+    Suggestions: (no suggestions)
+    First seen:  44 Smoke, v.43
+    Context:     …43.  Verily the hell-tree of Zaqqum…
+
+  Zayd  (×1)
+    Suggestions: nay, kayo, pad, land, day
+    First seen:  33 The Leagued Forces, v.37
+    Context:     …So when Zayd had finished all desire to remain with …
+
+GRAMMAR
+------------------------------------------------------------
+No grammar issues found (or LanguageTool unavailable).
+
