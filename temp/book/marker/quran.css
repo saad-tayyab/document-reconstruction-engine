@@ -136,3 +136,39 @@ body[epub\\:type="cover"] {
     margin: 0 auto;
     object-fit: contain;
 }
+
+/* EPUB contents page (after cover) — no list bullets */
+.toc-heading {
+    font-family: inherit;
+    font-size: 1.25em;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 1.25em;
+}
+
+nav[epub|type="toc"] ol,
+nav[epub\\:type="toc"] ol,
+#toc ol {
+    list-style: none;
+    list-style-type: none;
+    -epub-list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav[epub|type="toc"] li,
+nav[epub\\:type="toc"] li,
+#toc li {
+    list-style: none;
+    list-style-type: none;
+    -epub-list-style-type: none;
+    margin: 0.35em 0;
+    padding: 0;
+}
+
+nav[epub|type="toc"] a,
+nav[epub\\:type="toc"] a,
+#toc a {
+    color: inherit;
+    text-decoration: none;
+}

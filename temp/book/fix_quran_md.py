@@ -346,6 +346,53 @@ CONTENTS_PAGE_REF = re.compile(
     r"\s+(?:x+|ix|iv|xxxiv|xxx|\d{1,4})\s*$",
     re.IGNORECASE,
 )
+TOC_BULLET_ENTRY = re.compile(r"^\s*-\s+(\d{1,3})\.\s+(.+?)(?:\s+\d{1,4})?\s*$")
+TOC_TABLE_ENTRY = re.compile(r"^\s*\|\s*(\d{1,3})\.\s*\|\s*(.+?)(?:\s+\d{1,4})?\s*\|\s*$")
+TOC_ARABIC_SUFFIX = re.compile(r"\(([^)]+)\)\s*$")
+
+
+@dataclass
+class TocEntry:
+    english: str
+    arabic: Optional[str] = None
+
+
+def parse_toc_entries(front: str) -> dict[int, TocEntry]:
+    """Parse Contents list from front matter (raw.md lines ~11–128)."""
+    entries: dict[int, TocEntry] = {}
+    in_contents = False
+    for line in front.splitlines():
+        stripped = line.strip()
+        if stripped == "## CONTENTS":
+            in_contents = True
+            continue
+        if THEMES_SECTION.match(stripped):
+            break
+        if not in_contents:
+            continue
+        m = TOC_BULLET_ENTRY.match(stripped) or TOC_TABLE_ENTRY.match(stripped)
+        if not m:
+            continue
+        num = int(m.group(1))
+        title = re.sub(r"\s+\d{1,4}\s*$", "", m.group(2).strip())
+        am = TOC_ARABIC_SUFFIX.search(title)
+        if am:
+            entries[num] = TocEntry(english=title[: am.start()].strip(), arabic=am.group(1).strip())
+        else:
+            entries[num] = TocEntry(english=title)
+    return entries
+
+
+def format_surah_header_title(block: SurahBlock, toc: dict[int, TocEntry]) -> str:
+    info = SURAHS[block.number]
+    title = block.title.split(" ", 1)[1] if " " in block.title else block.title
+    if title.upper() != str(info["english"]).upper() and str(info["english"]).upper() in block.title.upper():
+        title = str(info["english"])
+    title = title.upper()
+    entry = toc.get(block.number)
+    if entry and entry.arabic:
+        return f"{title} ({entry.arabic})"
+    return title
 
 
 @dataclass
@@ -781,17 +828,19 @@ def indent_class(level: int) -> str:
     return f" indent-{min(level, 3)}"
 
 
-def render_surah_html(block: SurahBlock, verses: list[Verse], theme: Optional[str] = None) -> str:
-    info = SURAHS[block.number]
-    title = block.title.split(" ", 1)[1] if " " in block.title else block.title
-    if title.upper() != str(info["english"]).upper() and str(info["english"]).upper() in block.title.upper():
-        title = str(info["english"]).upper()
+def render_surah_html(
+    block: SurahBlock,
+    verses: list[Verse],
+    theme: Optional[str] = None,
+    toc: Optional[dict[int, TocEntry]] = None,
+) -> str:
+    title = format_surah_header_title(block, toc or {})
 
     lines = [
         '<div class="page-container">',
         '  <div class="content-frame">',
         f'    <div class="surah-number">{block.number}</div>',
-        f'    <div class="surah-title">{escape_html_text(title.upper())}</div>',
+        f'    <div class="surah-title">{escape_html_text(title)}</div>',
     ]
 
     if theme and theme.strip():
@@ -874,6 +923,7 @@ def process() -> None:
     raw = INPUT_PATH.read_text(encoding="utf-8")
     front, blocks, back = split_file(raw)
     themes = parse_themes(front)
+    toc = parse_toc_entries(front)
 
     output_parts: list[str] = []
     audit_results: list[dict] = []
@@ -881,7 +931,7 @@ def process() -> None:
         max_v = VERSE_COUNTS[block.number]
         verses = parse_surah_body(block.body_lines, max_v)
         audit_results.append(audit_surah(block, verses))
-        output_parts.append(render_surah_html(block, verses, themes.get(block.number)))
+        output_parts.append(render_surah_html(block, verses, themes.get(block.number), toc))
 
     if back.strip():
         output_parts.append(f'<div class="prose">\n\n{back.strip()}\n\n</div>')
