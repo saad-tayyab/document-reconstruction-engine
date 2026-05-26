@@ -487,10 +487,27 @@ def is_stray_markdown_header(line: str) -> bool:
     return bool(MARKDOWN_HEADER.match(line.strip()))
 
 
+def strip_blockquote_markers(text: str) -> str:
+    """Remove nested markdown blockquote prefixes from OCR lines."""
+    s = text.strip()
+    while s.startswith(">"):
+        s = re.sub(r"^>\s*", "", s, count=1).strip()
+    return s
+
+
+def is_blockquote_ref_line(line: str) -> bool:
+    """Drop OCR cross-refs like '> > 20' or '> > 404' (printed page/surah markers)."""
+    s = strip_blockquote_markers(line.strip())
+    if not s:
+        return bool(line.strip())
+    return bool(PAGE_NUMBER_ONLY.match(s))
+
+
 def is_junk_line(line: str) -> bool:
     return (
         is_running_head_line(line)
         or is_page_number_line(line)
+        or is_blockquote_ref_line(line)
         or is_stray_markdown_header(line)
     )
 
@@ -502,6 +519,8 @@ def remove_running_heads(text: str) -> str:
         if is_running_head_line(line):
             continue
         if is_page_number_line(line):
+            continue
+        if is_blockquote_ref_line(line):
             continue
         if is_stray_markdown_header(line):
             continue
@@ -523,11 +542,19 @@ def parse_bullet_depth(line: str) -> tuple[int, str]:
     return 0, line.strip()
 
 
+def strip_bold_markers(text: str) -> str:
+    """Remove markdown bold markers left by OCR (e.g. **ALIF LAM MIM**)."""
+    return text.replace("**", "")
+
+
 def normalize_line(line: str) -> tuple[int, str]:
     indent, text = parse_bullet_depth(line)
+    text = strip_blockquote_markers(text)
     text = BOLD_VERSE.sub(r"\1. ", text)
     text = re.sub(r"\*{1,2}(\d+)\*{1,2}\.", r"\1.", text)
-    return indent, text.strip()
+    text = strip_bold_markers(text)
+    text = re.sub(r"\s{2,}", " ", text).strip()
+    return indent, text
 
 
 def split_crammed_verse_parts(

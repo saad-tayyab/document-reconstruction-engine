@@ -4319,7 +4319,7 @@
       <span class="verse-segment"><span class="verse-number">44.</span> Verily We sent down the Torah. in which there is mighty guidance and light.</span>
       <span class="verse-segment">The prophets, who had utter submission to the Divine, long judged for those of Jewry by it, as did the godly men of knowledge and works, and the rabbis.</span>
       <span class="verse-segment">because of that which they had been enjoined to preserve of the Book of Allah, and were vigilant witnesses over.</span>
-      <span class="verse-segment">&gt; So let none of you fear men. but fear you Me:</span>
+      <span class="verse-segment">So let none of you fear men. but fear you Me:</span>
       <span class="verse-segment">And buy not a miserable price with My verses:</span>
       <span class="verse-segment">And whoever will not judge by what Allah has sent down, those are the unbelievers.</span>
     </div>
@@ -13095,7 +13095,6 @@
     <div class="text-block">
       <span class="verse-segment"><span class="verse-number">98.</span> And how many a generation before them We destroyed:</span>
       <span class="verse-segment">Do you so much as sense a single one of them or hear from them a sound?</span>
-      <span class="verse-segment">&gt; 20</span>
     </div>
   </div>
 </div>
@@ -16962,14 +16961,14 @@
       <span class="verse-segment">this one of his own people, and that of his enemies;</span>
       <span class="verse-segment">And the one of his own faith called to him for help against the one of his enemies;</span>
       <span class="verse-segment">So Moses struck him with his fist and finished him dead.</span>
-      <span class="verse-segment">He said, 'This is of the work of the Devil:</span>
+    </div>
+    <div class="text-block">
+      <span class="verse-segment"><span class="verse-number">15.</span> He said, 'This is of the work of the Devil:</span>
       <span class="verse-segment">Verily he is a manifest beguiling foe.'</span>
     </div>
     <div class="text-block">
-      <span class="verse-segment"><span class="verse-number">15.</span> &gt; 16. He said, 'My Lord,</span>
-    </div>
-    <div class="text-block">
-      <span class="verse-segment"><span class="verse-number">16.</span> truly I have wronged myself, so forgive me';</span>
+      <span class="verse-segment"><span class="verse-number">16.</span> He said, 'My Lord,</span>
+      <span class="verse-segment">truly I have wronged myself, so forgive me';</span>
       <span class="verse-segment">So He forgave him;</span>
       <span class="verse-segment">Verily He alone is the All-forgiving, the All-compassionate.</span>
     </div>
@@ -17774,7 +17773,7 @@
     </div>
     <div class="text-block">
       <span class="verse-segment indent-1"><span class="verse-number">1.</span> In the Name of Allah Most Merciful and Compassionate:</span>
-      <span class="verse-segment indent-1">**ALIF LAM MIM**</span>
+      <span class="verse-segment indent-1">ALIF LAM MIM</span>
     </div>
     <div class="text-block">
       <span class="verse-segment indent-2"><span class="verse-number">2.</span> The Byzantines have been overcome</span>
@@ -17785,11 +17784,10 @@
     <div class="text-block">
       <span class="verse-segment"><span class="verse-number">4.</span> In but a matter of years:</span>
       <span class="verse-segment">Allah's is the decision both ever before and forever after:</span>
-      <span class="verse-segment">And on that day shall believers exult 5. In the victory given by Allah:</span>
-      <span class="verse-segment">He gives victory to whomever He wills, while He is the Invincible, the All-compassionate:</span>
     </div>
     <div class="text-block">
-      <span class="verse-segment"><span class="verse-number">5.</span> &gt; 404</span>
+      <span class="verse-segment"><span class="verse-number">5.</span> And on that day shall believers exult 5. In the victory given by Allah:</span>
+      <span class="verse-segment">He gives victory to whomever He wills, while He is the Invincible, the All-compassionate:</span>
     </div>
     <div class="text-block">
       <span class="verse-segment"><span class="verse-number">6.</span> The solemn promise of Allah:</span>
@@ -23648,7 +23646,7 @@
     </div>
     <div class="text-block">
       <span class="verse-segment"><span class="verse-number">1.</span> In the Name of Allah Most Merciful and Compassionate:</span>
-      <span class="verse-segment">**QAF**</span>
+      <span class="verse-segment">QAF</span>
       <span class="verse-segment">By the magnificent Quran!</span>
     </div>
     <div class="text-block">
@@ -27110,8 +27108,10 @@
     </div>
     <div class="text-block">
       <span class="verse-segment indent-1"><span class="verse-number">21.</span> Say, 'I possess not for you on my own the slightest harm, or even any guidedness.'</span>
-      <span class="verse-segment indent-1">**22. Say:</span>
-      <span class="verse-segment indent-1">** Verily never should anyone protect me from Allah, nor should I find from Him any refuge:</span>
+    </div>
+    <div class="text-block">
+      <span class="verse-segment indent-1"><span class="verse-number">22.</span> Say:</span>
+      <span class="verse-segment indent-1">Verily never should anyone protect me from Allah, nor should I find from Him any refuge:</span>
     </div>
     <div class="text-block">
       <span class="verse-segment indent-1"><span class="verse-number">23.</span> Save to fully convey from Allah—</span>

@@ -71,7 +71,7 @@ Surah  English                      Arabic              Exp Found  Status
    69  The Indisputable             Al-Haqqa             52    52  OK
    70  The Ascending Pathways       Al-Ma'arij           44    43  MISSING: 9
    71  Noah                         Nuh                  28    28  OK
-   72  The Jinn                     Al-Jinn              28    26  MISSING: 22, 24
+   72  The Jinn                     Al-Jinn              28    27  MISSING: 24
    73  The Enwrapped                Al-Muzzammil         20    20  OK
    74  The Cloaked                  Al-Muddaththir       56    56  OK
    75  The Resurrection             Al-Qiyama            40    39  MISSING: 26
